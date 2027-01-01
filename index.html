@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sneaky Sharks | 9,999 Hand-Drawn Sharks on Ethereum</title>
+  <meta name="description" content="Sneaky Sharks is a collection of 9,999 uniquely hand-drawn sharks on Ethereum. Mint is not live yet.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <section class="hero" id="home" aria-label="Sneaky Sharks">
+    <div class="hero-ocean" aria-hidden="true"></div>
+    <div class="lockup">
+      <img class="logo" src="assets/wave_icon.png" alt="" width="96" height="40">
+      <h1 class="wordmark">Sneaky Sharks</h1>
+      <p class="eyebrow">9,999 hand-drawn sharks on Ethereum</p>
+    </div>
+
+    <div class="whirl-wrap">
+      <div class="whirl-control">
+      <button class="whirl" id="whirl" type="button" aria-label="Dive into the whirlpool to explore the sharks">
+        <svg class="whirl-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="w" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000308"/><stop offset="0.18" stop-color="#02182a"/><stop offset="0.45" stop-color="#07507a"/><stop offset="0.78" stop-color="#1f93ba"/><stop offset="0.95" stop-color="#7fd8ec"/><stop offset="1" stop-color="#c8f3fb"/></radialGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="1" stop-color="#bff0fb" stop-opacity="0.55"/></linearGradient></defs><circle cx="50" cy="50" r="50" fill="url(#w)"/><path d="M 55.53 50.37 L 55.77 50.69 L 55.98 51.01 L 56.17 51.37 L 56.34 51.74 L 56.48 52.14 L 56.60 52.55 L 56.69 52.99 L 56.76 53.44 L 56.79 53.91 L 56.79 54.39 L 56.76 54.88 L 56.70 55.38 L 56.60 55.89 L 56.46 56.40 L 56.29 56.91 L 56.08 57.43 L 55.84 57.93 L 55.55 58.44 L 55.23 58.93 L 54.88 59.42 L 54.48 59.89 L 54.05 60.34 L 53.58 60.77 L 53.08 61.19 L 52.54 61.58 L 51.97 61.94 L 51.37 62.28 L 50.74 62.58 L 50.08 62.85 L 49.40 63.09 L 48.68 63.29 L 47.95 63.45 L 47.20 63.56 L 46.42 63.64 L 45.64 63.67 L 44.83 63.65 L 44.02 63.59 L 43.21 63.48 L 42.38 63.31 L 41.56 63.10 L 40.73 62.84 L 39.91 62.53 L 39.10 62.16 L 38.30 61.75 L 37.52 61.28 L 36.75 60.76 L 36.00 60.19 L 35.27 59.58 L 34.57 58.91 L 33.91 58.19 L 33.27 57.43 L 32.67 56.63 L 32.11 55.78 L 31.59 54.89 L 31.12 53.96 L 30.69 53.00 L 30.32 52.00 L 29.99 50.97 L 29.72 49.91 L 29.51 48.83 L 29.36 47.72 L 29.27 46.59 L 29.23 45.45 L 29.27 44.29 L 29.37 43.13 L 29.53 41.96 L 29.76 40.79 L 30.06 39.62 L 30.42 38.45 L 30.86 37.30 L 31.36 36.16 L 31.93 35.04 L 32.56 33.94 L 33.27 32.86 L 34.04 31.82 L 34.87 30.81 L 35.76 29.84 L 36.72 28.91 L 37.73 28.02 L 38.81 27.18 L 39.93 26.40 L 41.11 25.67 L 42.34 25.00 L 43.61 24.40 L 44.93 23.85 L 46.29 23.38 L 47.68 22.98 L 49.10 22.65 L 50.55 22.40 L 52.03 22.23 L 53.53 22.13 L 55.04 22.12 L 56.56 22.19 L 58.09 22.34 L 59.63 22.58 L 61.16 22.90 L 62.68 23.31 L 64.19 23.81 L 65.68 24.39 L 67.15 25.05 L 68.59 25.80 L 70.01 26.64 L 71.38 27.55 L 72.71 28.55 L 74.00 29.63 L 75.24 30.78 L 76.42 32.01 L 77.54 33.30 L 78.60 34.67 L 79.59 36.10 L 80.51 37.60 L 81.35 39.15 L 82.11 40.76 L 82.79 42.42 L 83.38 44.12 L 83.89 45.87 L 84.30 47.65 L 84.61 49.46 L 84.83 51.31 L 84.96 53.17 L 84.98 55.05 L 84.90 56.94 L 84.71 58.84 L 84.43 60.73 L 84.04 62.63 L 83.54 64.51 L 82.94 66.37 L 82.24 68.21 L 81.43 70.02 L 80.52 71.79 L 79.51 73.53 L 78.41 75.21 L 77.20 76.85 L 75.90 78.43 L 74.51 79.95 L 73.04 81.40 L 71.47 82.77 L 69.83 84.07 L 68.11 85.29 L 66.31 86.41 L 64.45 87.45 L 62.52 88.39 L 60.53 89.23 L 58.49 89.97 L 56.40 90.60 L 54.26 91.11 L 52.09 91.52 L 49.89 91.81 L 47.66 91.99 L 45.42 92.04 L 43.16 91.98 L 40.90 91.79 L 38.63 91.48 L 36.38 91.04 L 34.14 90.49 L 31.92 89.81 L 29.72 89.00 L 27.57 88.08 L 25.45 87.04 L 23.28 85.82 L 19.12 93.46 L 21.52 94.73 L 24.08 95.92 L 26.69 96.96 L 29.33 97.86 L 32.00 98.61 L 34.69 99.21 L 37.39 99.66 L 40.10 99.97 L 42.81 100.12 L 45.50 100.14 L 48.18 100.01 L 50.83 99.73 L 53.44 99.32 L 56.02 98.77 L 58.54 98.09 L 61.02 97.28 L 63.42 96.34 L 65.76 95.29 L 68.03 94.11 L 70.22 92.82 L 72.32 91.43 L 74.33 89.93 L 76.24 88.34 L 78.06 86.66 L 79.77 84.89 L 81.37 83.05 L 82.87 81.13 L 84.24 79.15 L 85.51 77.11 L 86.65 75.02 L 87.67 72.89 L 88.57 70.72 L 89.34 68.52 L 90.00 66.29 L 90.52 64.05 L 90.93 61.80 L 91.20 59.55 L 91.36 57.30 L 91.39 55.06 L 91.31 52.83 L 91.10 50.63 L 90.78 48.46 L 90.35 46.33 L 89.80 44.24 L 89.15 42.19 L 88.39 40.20 L 87.54 38.26 L 86.58 36.39 L 85.54 34.59 L 84.41 32.86 L 83.19 31.20 L 81.90 29.63 L 80.53 28.14 L 79.10 26.73 L 77.60 25.42 L 76.05 24.20 L 74.44 23.07 L 72.79 22.04 L 71.10 21.11 L 69.38 20.28 L 67.63 19.55 L 65.85 18.92 L 64.06 18.39 L 62.26 17.96 L 60.45 17.64 L 58.64 17.42 L 56.84 17.29 L 55.05 17.27 L 53.27 17.34 L 51.52 17.50 L 49.80 17.76 L 48.10 18.11 L 46.45 18.55 L 44.83 19.07 L 43.26 19.68 L 41.74 20.36 L 40.27 21.12 L 38.86 21.95 L 37.51 22.85 L 36.22 23.81 L 35.00 24.83 L 33.85 25.91 L 32.77 27.03 L 31.77 28.21 L 30.83 29.42 L 29.98 30.67 L 29.20 31.95 L 28.50 33.26 L 27.89 34.60 L 27.35 35.95 L 26.89 37.31 L 26.51 38.68 L 26.21 40.06 L 26.00 41.43 L 25.85 42.81 L 25.79 44.17 L 25.80 45.51 L 25.89 46.84 L 26.05 48.15 L 26.27 49.44 L 26.57 50.69 L 26.93 51.91 L 27.35 53.09 L 27.83 54.24 L 28.37 55.34 L 28.97 56.40 L 29.61 57.41 L 30.30 58.37 L 31.04 59.28 L 31.81 60.13 L 32.62 60.93 L 33.46 61.67 L 34.34 62.35 L 35.23 62.98 L 36.15 63.54 L 37.09 64.05 L 38.04 64.49 L 39.00 64.87 L 39.97 65.20 L 40.94 65.46 L 41.91 65.66 L 42.87 65.81 L 43.83 65.90 L 44.78 65.93 L 45.71 65.91 L 46.62 65.83 L 47.52 65.70 L 48.39 65.52 L 49.24 65.30 L 50.05 65.03 L 50.84 64.72 L 51.59 64.37 L 52.31 63.98 L 52.99 63.55 L 53.64 63.10 L 54.24 62.61 L 54.81 62.10 L 55.33 61.56 L 55.80 61.01 L 56.24 60.43 L 56.63 59.85 L 56.98 59.25 L 57.28 58.64 L 57.54 58.03 L 57.75 57.41 L 57.93 56.80 L 58.06 56.18 L 58.14 55.58 L 58.19 54.98 L 58.20 54.39 L 58.17 53.82 L 58.10 53.26 L 58.00 52.73 L 57.86 52.21 L 57.69 51.71 L 57.50 51.24 L 57.27 50.79 L 57.02 50.37 L 56.75 49.98 L 56.47 49.63 Z" fill="url(#a)" opacity="0.9"/><path d="M 46.92 54.60 L 46.52 54.65 L 46.13 54.67 L 45.73 54.66 L 45.32 54.62 L 44.91 54.55 L 44.49 54.44 L 44.06 54.30 L 43.64 54.13 L 43.22 53.93 L 42.80 53.69 L 42.39 53.41 L 41.99 53.11 L 41.60 52.77 L 41.23 52.40 L 40.87 51.99 L 40.53 51.56 L 40.21 51.09 L 39.92 50.59 L 39.65 50.07 L 39.41 49.52 L 39.20 48.94 L 39.02 48.34 L 38.88 47.72 L 38.77 47.07 L 38.70 46.41 L 38.67 45.74 L 38.68 45.05 L 38.73 44.35 L 38.83 43.64 L 38.97 42.93 L 39.15 42.22 L 39.38 41.50 L 39.66 40.79 L 39.98 40.08 L 40.35 39.39 L 40.76 38.70 L 41.22 38.03 L 41.73 37.38 L 42.28 36.75 L 42.87 36.14 L 43.51 35.55 L 44.19 35.00 L 44.91 34.48 L 45.68 34.00 L 46.47 33.55 L 47.31 33.14 L 48.17 32.78 L 49.07 32.46 L 50.00 32.19 L 50.95 31.96 L 51.93 31.79 L 52.92 31.68 L 53.94 31.62 L 54.97 31.61 L 56.01 31.67 L 57.06 31.78 L 58.11 31.95 L 59.16 32.19 L 60.21 32.48 L 61.26 32.84 L 62.30 33.26 L 63.32 33.75 L 64.32 34.29 L 65.31 34.90 L 66.27 35.57 L 67.20 36.29 L 68.10 37.08 L 68.96 37.92 L 69.79 38.82 L 70.57 39.77 L 71.31 40.78 L 71.99 41.83 L 72.63 42.93 L 73.21 44.08 L 73.73 45.26 L 74.19 46.49 L 74.58 47.75 L 74.91 49.05 L 75.17 50.37 L 75.36 51.71 L 75.47 53.08 L 75.51 54.47 L 75.48 55.86 L 75.37 57.27 L 75.18 58.68 L 74.91 60.09 L 74.56 61.50 L 74.13 62.90 L 73.62 64.28 L 73.04 65.65 L 72.37 66.99 L 71.63 68.31 L 70.80 69.59 L 69.91 70.84 L 68.93 72.05 L 67.89 73.21 L 66.77 74.32 L 65.59 75.38 L 64.34 76.39 L 63.03 77.33 L 61.66 78.20 L 60.23 79.01 L 58.75 79.74 L 57.22 80.40 L 55.64 80.97 L 54.03 81.47 L 52.37 81.88 L 50.69 82.20 L 48.98 82.43 L 47.24 82.57 L 45.49 82.62 L 43.72 82.57 L 41.95 82.43 L 40.17 82.19 L 38.40 81.85 L 36.64 81.41 L 34.89 80.88 L 33.16 80.24 L 31.45 79.51 L 29.78 78.69 L 28.14 77.77 L 26.54 76.75 L 24.99 75.64 L 23.49 74.45 L 22.05 73.16 L 20.67 71.79 L 19.36 70.34 L 18.11 68.82 L 16.95 67.21 L 15.87 65.54 L 14.87 63.80 L 13.96 61.99 L 13.14 60.13 L 12.43 58.22 L 11.81 56.26 L 11.29 54.25 L 10.88 52.21 L 10.58 50.14 L 10.39 48.04 L 10.31 45.92 L 10.34 43.79 L 10.50 41.65 L 10.76 39.50 L 11.15 37.37 L 11.65 35.24 L 12.26 33.13 L 13.00 31.05 L 13.84 29.00 L 14.81 26.98 L 15.88 25.01 L 17.07 23.09 L 18.36 21.22 L 19.76 19.42 L 21.27 17.68 L 22.87 16.02 L 24.57 14.44 L 26.36 12.94 L 28.24 11.53 L 30.20 10.22 L 32.34 8.95 L 27.80 1.52 L 25.50 2.97 L 23.19 4.59 L 20.99 6.33 L 18.89 8.17 L 16.91 10.11 L 15.04 12.14 L 13.30 14.25 L 11.68 16.45 L 10.19 18.71 L 8.83 21.04 L 7.60 23.42 L 6.51 25.85 L 5.56 28.32 L 4.75 30.83 L 4.08 33.35 L 3.55 35.90 L 3.15 38.45 L 2.90 41.01 L 2.78 43.56 L 2.81 46.10 L 2.96 48.62 L 3.25 51.10 L 3.68 53.56 L 4.23 55.97 L 4.90 58.34 L 5.69 60.65 L 6.61 62.90 L 7.63 65.08 L 8.77 67.19 L 10.00 69.23 L 11.34 71.18 L 12.77 73.04 L 14.29 74.81 L 15.89 76.49 L 17.57 78.07 L 19.32 79.54 L 21.13 80.91 L 23.00 82.17 L 24.93 83.32 L 26.89 84.36 L 28.90 85.28 L 30.94 86.09 L 33.01 86.78 L 35.09 87.35 L 37.19 87.81 L 39.29 88.15 L 41.40 88.38 L 43.49 88.49 L 45.58 88.48 L 47.64 88.37 L 49.68 88.14 L 51.70 87.81 L 53.67 87.37 L 55.60 86.83 L 57.49 86.19 L 59.32 85.46 L 61.10 84.63 L 62.82 83.72 L 64.47 82.72 L 66.05 81.64 L 67.56 80.49 L 68.99 79.27 L 70.35 77.98 L 71.62 76.63 L 72.80 75.23 L 73.90 73.78 L 74.91 72.28 L 75.82 70.74 L 76.65 69.17 L 77.38 67.57 L 78.02 65.94 L 78.56 64.30 L 79.01 62.65 L 79.37 60.99 L 79.63 59.32 L 79.80 57.67 L 79.87 56.02 L 79.86 54.38 L 79.76 52.76 L 79.57 51.16 L 79.29 49.60 L 78.94 48.06 L 78.50 46.56 L 77.99 45.11 L 77.41 43.69 L 76.75 42.33 L 76.03 41.01 L 75.24 39.75 L 74.40 38.55 L 73.50 37.41 L 72.54 36.33 L 71.55 35.32 L 70.50 34.37 L 69.42 33.49 L 68.30 32.69 L 67.16 31.95 L 65.98 31.29 L 64.79 30.70 L 63.58 30.18 L 62.35 29.73 L 61.12 29.36 L 59.88 29.06 L 58.65 28.84 L 57.41 28.68 L 56.19 28.60 L 54.98 28.59 L 53.78 28.64 L 52.60 28.76 L 51.45 28.94 L 50.32 29.18 L 49.22 29.48 L 48.16 29.84 L 47.13 30.26 L 46.14 30.72 L 45.19 31.24 L 44.29 31.80 L 43.43 32.40 L 42.62 33.04 L 41.85 33.71 L 41.14 34.42 L 40.48 35.16 L 39.87 35.92 L 39.32 36.71 L 38.82 37.51 L 38.37 38.33 L 37.98 39.16 L 37.64 40.00 L 37.36 40.84 L 37.13 41.69 L 36.96 42.53 L 36.83 43.37 L 36.76 44.20 L 36.74 45.01 L 36.77 45.82 L 36.84 46.60 L 36.96 47.37 L 37.12 48.11 L 37.32 48.83 L 37.56 49.52 L 37.84 50.19 L 38.16 50.82 L 38.50 51.42 L 38.88 51.99 L 39.28 52.52 L 39.70 53.01 L 40.15 53.47 L 40.62 53.88 L 41.10 54.26 L 41.59 54.60 L 42.10 54.90 L 42.61 55.16 L 43.12 55.38 L 43.64 55.56 L 44.16 55.70 L 44.67 55.81 L 45.18 55.87 L 45.68 55.90 L 46.17 55.90 L 46.64 55.86 L 47.08 55.79 Z" fill="url(#a)" opacity="0.9"/><path d="M 47.56 45.03 L 47.71 44.66 L 47.89 44.31 L 48.10 43.97 L 48.34 43.64 L 48.61 43.32 L 48.91 43.01 L 49.24 42.71 L 49.60 42.43 L 49.99 42.16 L 50.41 41.92 L 50.85 41.70 L 51.31 41.51 L 51.80 41.34 L 52.31 41.20 L 52.84 41.09 L 53.39 41.02 L 53.95 40.98 L 54.53 40.97 L 55.12 41.00 L 55.72 41.07 L 56.32 41.18 L 56.93 41.32 L 57.54 41.51 L 58.15 41.74 L 58.76 42.01 L 59.36 42.32 L 59.95 42.67 L 60.53 43.07 L 61.09 43.50 L 61.64 43.98 L 62.16 44.50 L 62.67 45.05 L 63.15 45.65 L 63.60 46.28 L 64.02 46.95 L 64.40 47.65 L 64.75 48.38 L 65.07 49.15 L 65.34 49.94 L 65.57 50.76 L 65.75 51.60 L 65.89 52.47 L 65.98 53.36 L 66.02 54.26 L 66.01 55.17 L 65.95 56.10 L 65.83 57.03 L 65.66 57.97 L 65.43 58.90 L 65.14 59.84 L 64.80 60.77 L 64.41 61.69 L 63.95 62.60 L 63.44 63.50 L 62.87 64.37 L 62.25 65.22 L 61.57 66.05 L 60.84 66.84 L 60.06 67.60 L 59.23 68.33 L 58.35 69.02 L 57.42 69.66 L 56.44 70.26 L 55.42 70.81 L 54.37 71.31 L 53.27 71.75 L 52.14 72.14 L 50.98 72.46 L 49.79 72.73 L 48.57 72.93 L 47.33 73.06 L 46.08 73.13 L 44.81 73.13 L 43.53 73.06 L 42.24 72.92 L 40.95 72.70 L 39.66 72.41 L 38.37 72.05 L 37.10 71.61 L 35.84 71.10 L 34.59 70.52 L 33.37 69.86 L 32.18 69.13 L 31.02 68.33 L 29.89 67.46 L 28.81 66.53 L 27.76 65.52 L 26.77 64.45 L 25.82 63.32 L 24.93 62.13 L 24.10 60.88 L 23.33 59.58 L 22.63 58.22 L 22.00 56.82 L 21.44 55.37 L 20.96 53.89 L 20.55 52.36 L 20.22 50.81 L 19.98 49.23 L 19.82 47.62 L 19.75 45.99 L 19.77 44.36 L 19.87 42.71 L 20.07 41.05 L 20.36 39.40 L 20.74 37.75 L 21.21 36.12 L 21.77 34.50 L 22.42 32.90 L 23.17 31.32 L 24.01 29.78 L 24.93 28.28 L 25.94 26.81 L 27.04 25.40 L 28.22 24.03 L 29.48 22.72 L 30.82 21.47 L 32.23 20.29 L 33.71 19.18 L 35.27 18.14 L 36.88 17.18 L 38.56 16.31 L 40.30 15.52 L 42.08 14.82 L 43.92 14.21 L 45.79 13.70 L 47.70 13.29 L 49.65 12.98 L 51.62 12.77 L 53.61 12.67 L 55.62 12.68 L 57.63 12.79 L 59.65 13.02 L 61.67 13.35 L 63.68 13.80 L 65.67 14.35 L 67.65 15.02 L 69.59 15.79 L 71.51 16.68 L 73.38 17.67 L 75.21 18.76 L 76.99 19.97 L 78.71 21.27 L 80.37 22.67 L 81.96 24.16 L 83.48 25.75 L 84.91 27.43 L 86.27 29.19 L 87.53 31.03 L 88.70 32.95 L 89.77 34.94 L 90.74 36.99 L 91.60 39.11 L 92.36 41.28 L 92.99 43.50 L 93.52 45.76 L 93.92 48.06 L 94.20 50.39 L 94.35 52.74 L 94.38 55.23 L 103.08 55.01 L 102.98 52.29 L 102.73 49.49 L 102.33 46.71 L 101.78 43.97 L 101.10 41.29 L 100.27 38.66 L 99.31 36.09 L 98.22 33.59 L 97.00 31.17 L 95.67 28.82 L 94.22 26.57 L 92.66 24.41 L 90.99 22.36 L 89.23 20.40 L 87.38 18.55 L 85.44 16.82 L 83.42 15.20 L 81.34 13.70 L 79.18 12.33 L 76.98 11.08 L 74.72 9.96 L 72.42 8.97 L 70.08 8.10 L 67.72 7.37 L 65.33 6.77 L 62.93 6.31 L 60.53 5.97 L 58.12 5.77 L 55.73 5.69 L 53.35 5.75 L 50.99 5.93 L 48.66 6.24 L 46.37 6.67 L 44.11 7.22 L 41.91 7.88 L 39.76 8.66 L 37.67 9.54 L 35.64 10.53 L 33.68 11.62 L 31.80 12.81 L 30.00 14.09 L 28.28 15.45 L 26.65 16.89 L 25.11 18.41 L 23.66 20.00 L 22.31 21.65 L 21.07 23.36 L 19.92 25.12 L 18.88 26.93 L 17.95 28.78 L 17.13 30.66 L 16.41 32.56 L 15.80 34.49 L 15.30 36.44 L 14.91 38.39 L 14.63 40.35 L 14.46 42.30 L 14.39 44.24 L 14.43 46.17 L 14.57 48.08 L 14.81 49.96 L 15.16 51.81 L 15.59 53.63 L 16.13 55.40 L 16.75 57.13 L 17.46 58.81 L 18.25 60.43 L 19.13 62.00 L 20.08 63.50 L 21.10 64.93 L 22.18 66.29 L 23.33 67.58 L 24.54 68.80 L 25.80 69.94 L 27.11 71.00 L 28.46 71.97 L 29.85 72.86 L 31.28 73.67 L 32.73 74.39 L 34.21 75.02 L 35.70 75.57 L 37.21 76.03 L 38.72 76.40 L 40.24 76.69 L 41.76 76.89 L 43.27 77.00 L 44.77 77.04 L 46.25 76.98 L 47.72 76.85 L 49.15 76.64 L 50.56 76.36 L 51.94 76.00 L 53.28 75.57 L 54.58 75.07 L 55.84 74.51 L 57.05 73.88 L 58.21 73.20 L 59.32 72.46 L 60.38 71.67 L 61.38 70.83 L 62.31 69.95 L 63.19 69.03 L 64.00 68.07 L 64.75 67.08 L 65.44 66.06 L 66.06 65.02 L 66.61 63.95 L 67.10 62.88 L 67.52 61.79 L 67.87 60.69 L 68.15 59.59 L 68.38 58.49 L 68.53 57.39 L 68.62 56.30 L 68.65 55.22 L 68.62 54.16 L 68.53 53.11 L 68.38 52.09 L 68.18 51.09 L 67.92 50.12 L 67.61 49.18 L 67.25 48.27 L 66.85 47.39 L 66.41 46.56 L 65.92 45.76 L 65.40 45.01 L 64.84 44.30 L 64.25 43.63 L 63.63 43.01 L 62.99 42.44 L 62.33 41.91 L 61.65 41.44 L 60.95 41.01 L 60.24 40.63 L 59.52 40.30 L 58.80 40.02 L 58.08 39.79 L 57.35 39.61 L 56.63 39.47 L 55.92 39.38 L 55.21 39.33 L 54.52 39.33 L 53.84 39.37 L 53.18 39.46 L 52.54 39.58 L 51.92 39.74 L 51.33 39.93 L 50.76 40.16 L 50.22 40.42 L 49.71 40.70 L 49.23 41.02 L 48.78 41.35 L 48.36 41.71 L 47.98 42.09 L 47.64 42.48 L 47.32 42.89 L 47.05 43.31 L 46.81 43.73 L 46.61 44.17 L 46.44 44.58 Z" fill="url(#a)" opacity="0.9"/><path d="M 52.19 53.09 L 52.13 53.44 L 52.04 53.78 L 51.92 54.12 L 51.76 54.47 L 51.57 54.80 L 51.34 55.13 L 51.07 55.45 L 50.77 55.76 L 50.44 56.05 L 50.07 56.32 L 49.67 56.56 L 49.24 56.78 L 48.78 56.97 L 48.30 57.13 L 47.79 57.25 L 47.25 57.34 L 46.70 57.39 L 46.13 57.39 L 45.55 57.36 L 44.96 57.28 L 44.36 57.15 L 43.75 56.97 L 43.15 56.75 L 42.55 56.48 L 41.96 56.16 L 41.38 55.79 L 40.82 55.37 L 40.28 54.90 L 39.75 54.38 L 39.26 53.82 L 38.80 53.21 L 38.37 52.56 L 37.98 51.87 L 37.63 51.14 L 37.33 50.38 L 37.08 49.57 L 36.88 48.74 L 36.73 47.89 L 36.64 47.00 L 36.61 46.10 L 36.64 45.19 L 36.73 44.26 L 36.89 43.33 L 37.11 42.39 L 37.40 41.45 L 37.76 40.53 L 38.18 39.61 L 38.68 38.71 L 39.24 37.83 L 39.86 36.98 L 40.55 36.16 L 41.31 35.38 L 42.13 34.63 L 43.00 33.94 L 43.93 33.29 L 44.92 32.70 L 45.96 32.16 L 47.04 31.69 L 48.17 31.29 L 49.34 30.96 L 50.54 30.70 L 51.77 30.52 L 53.03 30.41 L 54.30 30.39 L 55.60 30.45 L 56.90 30.60 L 58.20 30.84 L 59.50 31.16 L 60.79 31.57 L 62.07 32.08 L 63.32 32.66 L 64.55 33.34 L 65.75 34.11 L 66.90 34.95 L 68.01 35.89 L 69.07 36.90 L 70.08 37.99 L 71.02 39.15 L 71.89 40.39 L 72.69 41.70 L 73.41 43.06 L 74.05 44.49 L 74.60 45.97 L 75.06 47.49 L 75.42 49.06 L 75.69 50.66 L 75.85 52.29 L 75.91 53.95 L 75.86 55.62 L 75.70 57.30 L 75.43 58.98 L 75.05 60.66 L 74.56 62.33 L 73.96 63.97 L 73.25 65.59 L 72.43 67.17 L 71.50 68.72 L 70.47 70.21 L 69.33 71.64 L 68.09 73.01 L 66.76 74.31 L 65.33 75.54 L 63.81 76.67 L 62.22 77.72 L 60.54 78.67 L 58.79 79.52 L 56.98 80.27 L 55.11 80.90 L 53.19 81.41 L 51.22 81.80 L 49.21 82.07 L 47.18 82.22 L 45.13 82.23 L 43.06 82.11 L 40.99 81.86 L 38.92 81.47 L 36.87 80.95 L 34.84 80.29 L 32.84 79.50 L 30.88 78.58 L 28.97 77.52 L 27.12 76.34 L 25.33 75.04 L 23.62 73.61 L 21.99 72.06 L 20.45 70.41 L 19.00 68.64 L 17.67 66.78 L 16.44 64.82 L 15.34 62.77 L 14.36 60.65 L 13.52 58.45 L 12.81 56.18 L 12.24 53.86 L 11.81 51.49 L 11.54 49.09 L 11.42 46.65 L 11.45 44.20 L 11.64 41.74 L 11.99 39.28 L 12.50 36.83 L 13.16 34.40 L 13.98 32.01 L 14.96 29.65 L 16.10 27.35 L 17.38 25.11 L 18.82 22.95 L 20.39 20.86 L 22.11 18.87 L 23.96 16.98 L 25.94 15.20 L 28.04 13.54 L 30.25 12.01 L 32.57 10.61 L 34.99 9.35 L 37.50 8.25 L 40.09 7.30 L 42.75 6.51 L 45.46 5.88 L 48.28 5.42 L 47.82 2.66 L 44.92 3.15 L 42.03 3.83 L 39.21 4.68 L 36.47 5.70 L 33.80 6.89 L 31.24 8.24 L 28.78 9.74 L 26.43 11.38 L 24.21 13.16 L 22.11 15.06 L 20.16 17.08 L 18.34 19.21 L 16.67 21.44 L 15.16 23.75 L 13.81 26.14 L 12.61 28.59 L 11.58 31.10 L 10.72 33.65 L 10.03 36.24 L 9.50 38.85 L 9.14 41.47 L 8.96 44.09 L 8.93 46.71 L 9.08 49.30 L 9.38 51.86 L 9.85 54.37 L 10.47 56.84 L 11.24 59.25 L 12.15 61.59 L 13.21 63.85 L 14.40 66.02 L 15.71 68.10 L 17.14 70.08 L 18.69 71.95 L 20.34 73.70 L 22.09 75.34 L 23.92 76.85 L 25.84 78.23 L 27.82 79.47 L 29.86 80.58 L 31.96 81.55 L 34.10 82.38 L 36.26 83.07 L 38.46 83.61 L 40.66 84.01 L 42.87 84.27 L 45.08 84.38 L 47.27 84.35 L 49.44 84.19 L 51.57 83.89 L 53.67 83.45 L 55.72 82.89 L 57.71 82.20 L 59.64 81.40 L 61.50 80.48 L 63.28 79.45 L 64.98 78.32 L 66.59 77.09 L 68.10 75.78 L 69.52 74.38 L 70.83 72.90 L 72.03 71.36 L 73.13 69.76 L 74.11 68.11 L 74.97 66.41 L 75.72 64.67 L 76.35 62.91 L 76.86 61.12 L 77.25 59.33 L 77.52 57.52 L 77.68 55.73 L 77.72 53.94 L 77.64 52.17 L 77.45 50.42 L 77.16 48.71 L 76.75 47.03 L 76.25 45.40 L 75.65 43.83 L 74.95 42.31 L 74.16 40.85 L 73.30 39.46 L 72.35 38.14 L 71.33 36.90 L 70.24 35.74 L 69.10 34.67 L 67.90 33.68 L 66.65 32.78 L 65.36 31.97 L 64.03 31.26 L 62.68 30.64 L 61.30 30.11 L 59.91 29.68 L 58.51 29.35 L 57.11 29.11 L 55.71 28.97 L 54.32 28.91 L 52.95 28.95 L 51.60 29.07 L 50.27 29.28 L 48.98 29.58 L 47.73 29.95 L 46.52 30.40 L 45.36 30.92 L 44.25 31.50 L 43.19 32.16 L 42.19 32.86 L 41.26 33.63 L 40.39 34.44 L 39.58 35.30 L 38.85 36.19 L 38.18 37.12 L 37.59 38.08 L 37.07 39.05 L 36.62 40.05 L 36.25 41.06 L 35.95 42.08 L 35.72 43.10 L 35.56 44.11 L 35.47 45.12 L 35.46 46.11 L 35.51 47.09 L 35.62 48.05 L 35.79 48.98 L 36.03 49.88 L 36.32 50.74 L 36.66 51.58 L 37.05 52.37 L 37.49 53.11 L 37.97 53.82 L 38.48 54.47 L 39.03 55.08 L 39.61 55.63 L 40.22 56.13 L 40.85 56.58 L 41.49 56.97 L 42.15 57.31 L 42.81 57.60 L 43.48 57.83 L 44.15 58.01 L 44.82 58.14 L 45.47 58.21 L 46.12 58.24 L 46.75 58.22 L 47.36 58.15 L 47.95 58.04 L 48.52 57.89 L 49.06 57.70 L 49.57 57.47 L 50.05 57.21 L 50.49 56.92 L 50.90 56.61 L 51.27 56.27 L 51.60 55.91 L 51.89 55.54 L 52.14 55.15 L 52.35 54.76 L 52.52 54.36 L 52.65 53.96 L 52.74 53.56 L 52.78 53.18 Z" fill="#ffffff" opacity="0.55"/><path d="M 46.23 50.35 L 45.95 50.13 L 45.70 49.88 L 45.47 49.60 L 45.25 49.29 L 45.06 48.96 L 44.88 48.59 L 44.74 48.20 L 44.63 47.79 L 44.54 47.36 L 44.49 46.90 L 44.48 46.44 L 44.51 45.95 L 44.57 45.46 L 44.68 44.96 L 44.83 44.46 L 45.02 43.95 L 45.25 43.45 L 45.53 42.95 L 45.85 42.47 L 46.22 41.99 L 46.63 41.54 L 47.08 41.10 L 47.58 40.69 L 48.11 40.31 L 48.69 39.96 L 49.30 39.64 L 49.94 39.37 L 50.62 39.13 L 51.33 38.94 L 52.06 38.79 L 52.82 38.69 L 53.59 38.65 L 54.39 38.66 L 55.19 38.72 L 56.01 38.84 L 56.83 39.02 L 57.65 39.26 L 58.47 39.56 L 59.27 39.93 L 60.07 40.35 L 60.85 40.83 L 61.61 41.38 L 62.34 41.98 L 63.04 42.64 L 63.70 43.36 L 64.33 44.14 L 64.91 44.96 L 65.44 45.84 L 65.92 46.76 L 66.34 47.73 L 66.71 48.74 L 67.01 49.78 L 67.24 50.86 L 67.41 51.97 L 67.50 53.10 L 67.52 54.25 L 67.47 55.42 L 67.33 56.59 L 67.12 57.77 L 66.82 58.95 L 66.45 60.12 L 65.99 61.28 L 65.45 62.42 L 64.83 63.53 L 64.13 64.62 L 63.35 65.67 L 62.50 66.68 L 61.56 67.64 L 60.56 68.56 L 59.49 69.41 L 58.35 70.20 L 57.15 70.93 L 55.89 71.58 L 54.58 72.16 L 53.22 72.66 L 51.81 73.07 L 50.36 73.39 L 48.88 73.62 L 47.38 73.76 L 45.85 73.80 L 44.30 73.74 L 42.75 73.58 L 41.19 73.32 L 39.64 72.96 L 38.10 72.49 L 36.58 71.91 L 35.09 71.24 L 33.63 70.46 L 32.20 69.58 L 30.83 68.61 L 29.50 67.53 L 28.24 66.37 L 27.04 65.11 L 25.92 63.77 L 24.87 62.34 L 23.91 60.84 L 23.04 59.26 L 22.27 57.62 L 21.59 55.92 L 21.02 54.16 L 20.57 52.35 L 20.22 50.51 L 19.99 48.63 L 19.88 46.72 L 19.90 44.79 L 20.04 42.85 L 20.30 40.91 L 20.69 38.98 L 21.20 37.05 L 21.85 35.15 L 22.62 33.28 L 23.51 31.45 L 24.53 29.67 L 25.66 27.94 L 26.92 26.27 L 28.29 24.67 L 29.76 23.16 L 31.35 21.73 L 33.03 20.39 L 34.81 19.15 L 36.68 18.03 L 38.63 17.01 L 40.65 16.12 L 42.75 15.35 L 44.90 14.71 L 47.10 14.20 L 49.35 13.83 L 51.63 13.61 L 53.94 13.53 L 56.27 13.60 L 58.60 13.81 L 60.93 14.18 L 63.24 14.70 L 65.54 15.36 L 67.80 16.18 L 70.02 17.15 L 72.19 18.26 L 74.30 19.52 L 76.33 20.91 L 78.29 22.44 L 80.16 24.11 L 81.93 25.90 L 83.59 27.81 L 85.14 29.83 L 86.57 31.96 L 87.86 34.20 L 89.02 36.52 L 90.04 38.93 L 90.90 41.41 L 91.61 43.96 L 92.17 46.56 L 92.55 49.21 L 92.77 51.89 L 92.83 54.60 L 92.70 57.33 L 92.41 60.05 L 91.94 62.77 L 91.29 65.46 L 90.48 68.13 L 89.47 70.80 L 92.09 71.78 L 93.11 69.03 L 93.97 66.19 L 94.64 63.32 L 95.13 60.43 L 95.43 57.53 L 95.54 54.63 L 95.47 51.75 L 95.23 48.90 L 94.80 46.08 L 94.20 43.32 L 93.43 40.61 L 92.49 37.98 L 91.40 35.42 L 90.15 32.95 L 88.76 30.59 L 87.23 28.33 L 85.58 26.18 L 83.80 24.16 L 81.90 22.26 L 79.90 20.50 L 77.81 18.88 L 75.64 17.41 L 73.39 16.08 L 71.07 14.91 L 68.70 13.90 L 66.29 13.04 L 63.84 12.34 L 61.37 11.81 L 58.89 11.43 L 56.41 11.21 L 53.93 11.16 L 51.47 11.25 L 49.04 11.51 L 46.65 11.91 L 44.30 12.47 L 42.01 13.16 L 39.79 13.99 L 37.64 14.96 L 35.56 16.05 L 33.58 17.27 L 31.69 18.60 L 29.91 20.03 L 28.23 21.57 L 26.66 23.20 L 25.21 24.91 L 23.89 26.69 L 22.69 28.55 L 21.61 30.46 L 20.67 32.42 L 19.87 34.42 L 19.19 36.45 L 18.66 38.51 L 18.25 40.58 L 17.99 42.65 L 17.86 44.72 L 17.85 46.78 L 17.99 48.81 L 18.24 50.82 L 18.63 52.79 L 19.13 54.71 L 19.75 56.59 L 20.48 58.40 L 21.32 60.15 L 22.27 61.83 L 23.30 63.42 L 24.43 64.94 L 25.65 66.37 L 26.94 67.70 L 28.30 68.94 L 29.72 70.07 L 31.20 71.11 L 32.73 72.03 L 34.30 72.85 L 35.91 73.56 L 37.54 74.16 L 39.19 74.65 L 40.86 75.03 L 42.52 75.30 L 44.19 75.45 L 45.84 75.50 L 47.48 75.44 L 49.10 75.28 L 50.68 75.02 L 52.23 74.66 L 53.73 74.21 L 55.19 73.66 L 56.59 73.03 L 57.94 72.31 L 59.22 71.52 L 60.43 70.66 L 61.57 69.73 L 62.64 68.74 L 63.63 67.69 L 64.54 66.60 L 65.36 65.46 L 66.10 64.29 L 66.76 63.08 L 67.32 61.85 L 67.80 60.60 L 68.19 59.33 L 68.50 58.06 L 68.71 56.79 L 68.85 55.52 L 68.89 54.27 L 68.86 53.03 L 68.74 51.81 L 68.55 50.62 L 68.28 49.45 L 67.94 48.33 L 67.54 47.25 L 67.06 46.21 L 66.53 45.21 L 65.94 44.27 L 65.30 43.39 L 64.62 42.56 L 63.89 41.79 L 63.12 41.08 L 62.32 40.44 L 61.49 39.86 L 60.64 39.35 L 59.77 38.90 L 58.88 38.52 L 57.99 38.21 L 57.09 37.96 L 56.20 37.78 L 55.31 37.66 L 54.43 37.60 L 53.56 37.61 L 52.71 37.67 L 51.89 37.79 L 51.09 37.97 L 50.32 38.19 L 49.58 38.46 L 48.88 38.78 L 48.21 39.14 L 47.59 39.54 L 47.01 39.97 L 46.48 40.44 L 45.99 40.93 L 45.54 41.44 L 45.15 41.97 L 44.80 42.52 L 44.51 43.08 L 44.26 43.64 L 44.06 44.21 L 43.91 44.78 L 43.80 45.34 L 43.75 45.89 L 43.73 46.44 L 43.76 46.96 L 43.83 47.47 L 43.94 47.96 L 44.08 48.43 L 44.26 48.87 L 44.47 49.28 L 44.70 49.66 L 44.97 50.00 L 45.25 50.32 L 45.55 50.59 L 45.86 50.82 Z" fill="#ffffff" opacity="0.55"/><path d="M 51.58 46.56 L 51.91 46.43 L 52.25 46.34 L 52.61 46.27 L 52.99 46.24 L 53.38 46.24 L 53.78 46.27 L 54.19 46.34 L 54.60 46.45 L 55.02 46.60 L 55.43 46.78 L 55.85 47.00 L 56.25 47.27 L 56.65 47.57 L 57.03 47.91 L 57.39 48.29 L 57.73 48.71 L 58.05 49.16 L 58.34 49.65 L 58.60 50.18 L 58.82 50.73 L 59.01 51.31 L 59.16 51.92 L 59.27 52.56 L 59.33 53.21 L 59.35 53.88 L 59.32 54.57 L 59.24 55.27 L 59.11 55.97 L 58.92 56.68 L 58.68 57.39 L 58.38 58.09 L 58.04 58.79 L 57.63 59.47 L 57.17 60.14 L 56.66 60.78 L 56.09 61.40 L 55.47 61.99 L 54.80 62.55 L 54.09 63.07 L 53.32 63.55 L 52.51 63.98 L 51.66 64.36 L 50.78 64.69 L 49.85 64.97 L 48.90 65.18 L 47.92 65.34 L 46.91 65.43 L 45.88 65.45 L 44.84 65.40 L 43.79 65.29 L 42.74 65.10 L 41.68 64.84 L 40.63 64.50 L 39.59 64.09 L 38.56 63.61 L 37.56 63.05 L 36.58 62.42 L 35.63 61.71 L 34.71 60.94 L 33.84 60.09 L 33.01 59.18 L 32.24 58.21 L 31.52 57.17 L 30.87 56.08 L 30.28 54.93 L 29.75 53.73 L 29.31 52.48 L 28.94 51.19 L 28.65 49.87 L 28.44 48.51 L 28.33 47.13 L 28.30 45.73 L 28.36 44.31 L 28.52 42.89 L 28.77 41.46 L 29.12 40.03 L 29.56 38.62 L 30.10 37.22 L 30.73 35.85 L 31.46 34.50 L 32.29 33.19 L 33.20 31.93 L 34.21 30.71 L 35.30 29.55 L 36.47 28.45 L 37.73 27.42 L 39.06 26.47 L 40.47 25.59 L 41.94 24.80 L 43.47 24.09 L 45.06 23.48 L 46.71 22.97 L 48.39 22.56 L 50.12 22.26 L 51.88 22.07 L 53.66 21.99 L 55.46 22.02 L 57.27 22.17 L 59.08 22.44 L 60.89 22.83 L 62.68 23.33 L 64.45 23.96 L 66.19 24.70 L 67.90 25.56 L 69.56 26.54 L 71.17 27.62 L 72.72 28.82 L 74.20 30.13 L 75.61 31.54 L 76.93 33.04 L 78.17 34.64 L 79.31 36.33 L 80.35 38.11 L 81.28 39.96 L 82.09 41.88 L 82.79 43.86 L 83.37 45.90 L 83.81 47.98 L 84.13 50.11 L 84.31 52.27 L 84.35 54.45 L 84.26 56.65 L 84.02 58.85 L 83.64 61.05 L 83.12 63.23 L 82.45 65.39 L 81.65 67.52 L 80.70 69.61 L 79.61 71.65 L 78.39 73.63 L 77.04 75.54 L 75.56 77.37 L 73.95 79.12 L 72.23 80.77 L 70.39 82.32 L 68.44 83.76 L 66.39 85.09 L 64.25 86.28 L 62.02 87.35 L 59.72 88.28 L 57.35 89.07 L 54.91 89.70 L 52.42 90.19 L 49.90 90.52 L 47.34 90.69 L 44.75 90.69 L 42.16 90.53 L 39.57 90.21 L 36.99 89.72 L 34.42 89.06 L 31.89 88.24 L 29.41 87.25 L 26.97 86.10 L 24.60 84.79 L 22.30 83.32 L 20.09 81.70 L 17.97 79.94 L 15.96 78.03 L 14.06 75.99 L 12.26 73.78 L 10.09 75.56 L 11.97 77.82 L 14.00 79.99 L 16.15 82.00 L 18.41 83.87 L 20.77 85.58 L 23.22 87.13 L 25.75 88.51 L 28.34 89.72 L 30.99 90.76 L 33.69 91.62 L 36.42 92.30 L 39.17 92.81 L 41.93 93.14 L 44.69 93.30 L 47.43 93.28 L 50.15 93.08 L 52.84 92.72 L 55.48 92.19 L 58.07 91.50 L 60.59 90.65 L 63.04 89.65 L 65.41 88.50 L 67.68 87.21 L 69.85 85.79 L 71.92 84.25 L 73.86 82.59 L 75.69 80.82 L 77.39 78.94 L 78.96 76.98 L 80.39 74.94 L 81.68 72.82 L 82.82 70.65 L 83.81 68.42 L 84.66 66.14 L 85.35 63.83 L 85.90 61.50 L 86.29 59.16 L 86.53 56.81 L 86.61 54.47 L 86.55 52.15 L 86.35 49.85 L 86.00 47.58 L 85.51 45.36 L 84.88 43.19 L 84.12 41.08 L 83.24 39.04 L 82.24 37.07 L 81.12 35.19 L 79.89 33.39 L 78.56 31.69 L 77.14 30.10 L 75.63 28.60 L 74.03 27.22 L 72.37 25.95 L 70.65 24.80 L 68.87 23.77 L 67.04 22.87 L 65.17 22.09 L 63.27 21.43 L 61.35 20.91 L 59.42 20.51 L 57.48 20.24 L 55.55 20.09 L 53.63 20.07 L 51.72 20.17 L 49.85 20.39 L 48.00 20.73 L 46.20 21.18 L 44.45 21.74 L 42.75 22.40 L 41.12 23.17 L 39.55 24.03 L 38.06 24.98 L 36.64 26.02 L 35.30 27.13 L 34.05 28.32 L 32.90 29.57 L 31.83 30.88 L 30.86 32.24 L 29.99 33.65 L 29.22 35.10 L 28.56 36.58 L 27.99 38.08 L 27.53 39.60 L 27.17 41.13 L 26.92 42.66 L 26.76 44.19 L 26.71 45.72 L 26.75 47.22 L 26.89 48.70 L 27.13 50.16 L 27.45 51.58 L 27.86 52.96 L 28.36 54.29 L 28.93 55.57 L 29.58 56.80 L 30.30 57.97 L 31.08 59.08 L 31.92 60.12 L 32.82 61.09 L 33.77 61.99 L 34.76 62.81 L 35.79 63.56 L 36.86 64.23 L 37.95 64.82 L 39.06 65.33 L 40.19 65.76 L 41.33 66.11 L 42.47 66.37 L 43.62 66.56 L 44.75 66.68 L 45.88 66.71 L 46.99 66.67 L 48.07 66.56 L 49.13 66.38 L 50.17 66.13 L 51.16 65.82 L 52.12 65.45 L 53.04 65.02 L 53.91 64.54 L 54.73 64.01 L 55.50 63.43 L 56.22 62.81 L 56.88 62.16 L 57.49 61.48 L 58.03 60.77 L 58.52 60.03 L 58.95 59.28 L 59.32 58.51 L 59.63 57.74 L 59.88 56.96 L 60.07 56.18 L 60.20 55.40 L 60.28 54.64 L 60.29 53.88 L 60.26 53.14 L 60.18 52.43 L 60.04 51.73 L 59.86 51.06 L 59.64 50.42 L 59.38 49.81 L 59.08 49.24 L 58.74 48.70 L 58.38 48.21 L 57.99 47.75 L 57.57 47.34 L 57.14 46.96 L 56.68 46.64 L 56.22 46.35 L 55.75 46.11 L 55.27 45.92 L 54.80 45.77 L 54.32 45.66 L 53.85 45.59 L 53.39 45.57 L 52.95 45.59 L 52.51 45.64 L 52.10 45.73 L 51.71 45.85 L 51.36 46.00 Z" fill="#ffffff" opacity="0.55"/><circle cx="50" cy="50" r="9" fill="#000206"/><circle cx="50" cy="50" r="12" fill="none" stroke="#7fd8ec" stroke-opacity="0.35" stroke-width="1.5"/><ellipse cx="36" cy="24" rx="16" ry="6" fill="#ffffff" opacity="0.28" transform="rotate(-30 36 24)"/></svg>
+      </button>
+        <label class="whirl-fallback" for="dive-fallback" title="Dive into the whirlpool to explore the sharks"></label>
+      </div>
+      <label class="whirl-hint" for="dive-fallback">Tap the whirlpool to dive in and explore the sharks</label>
+    </div>
+
+    <div class="cast" id="cast" aria-label="Sneaky Sharks from the collection">
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing pixel glasses"><img src="assets/shark_pixel_glasses.webp" alt="Hand-drawn shark wearing pixel glasses" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing headphones"><img src="assets/shark_headphones.webp" alt="Hand-drawn shark wearing headphones" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a top hat"><img src="assets/shark_top_hat.webp" alt="Hand-drawn shark wearing a top hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a chef hat"><img src="assets/shark_chef_hat.webp" alt="Hand-drawn shark wearing a chef hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a sailor hat"><img src="assets/shark_sailor_hat.webp" alt="Hand-drawn shark wearing a sailor hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a jester hat"><img src="assets/shark_jester_hat.webp" alt="Hand-drawn shark wearing a jester hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a sun hat"><img src="assets/shark_sun_hat.webp" alt="Hand-drawn shark wearing a sun hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a beret"><img src="assets/shark_beret.webp" alt="Hand-drawn shark wearing a beret" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a Santa hat"><img src="assets/shark_santa_hat.webp" alt="Hand-drawn shark wearing a Santa hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a red hat"><img src="assets/shark_red_hat.webp" alt="Hand-drawn shark wearing a red hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn shark wearing a sun hat on a pale background"><img src="assets/shark_sun_hat_pale.webp" alt="Hand-drawn shark wearing a sun hat on a pale background" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn orange shark wearing a blue hat"><img src="assets/shark_orange_blue_hat.webp" alt="Hand-drawn orange shark wearing a blue hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn purple shark with a long red tongue"><img src="assets/shark_7992.webp" alt="Hand-drawn purple shark with a long red tongue" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn yellow shark wearing a small yellow hat"><img src="assets/shark_7993.webp" alt="Hand-drawn yellow shark wearing a small yellow hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn yellow shark wearing a purple cap"><img src="assets/shark_7995.webp" alt="Hand-drawn yellow shark wearing a purple cap" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn green shark wearing dark glasses"><img src="assets/shark_7996.webp" alt="Hand-drawn green shark wearing dark glasses" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn brown shark wearing a beige cap"><img src="assets/shark_7997.webp" alt="Hand-drawn brown shark wearing a beige cap" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn blue shark wearing a yellow sun hat"><img src="assets/shark_7998.webp" alt="Hand-drawn blue shark wearing a yellow sun hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn red and white shark wearing a dark magenta cap"><img src="assets/shark_7999.webp" alt="Hand-drawn red and white shark wearing a dark magenta cap" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn red shark wearing a black and white checkered hat"><img src="assets/shark_8000.webp" alt="Hand-drawn red shark wearing a black and white checkered hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn purple and yellow shark wearing a yellow sun hat"><img src="assets/shark_8003.webp" alt="Hand-drawn purple and yellow shark wearing a yellow sun hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn teal and brown shark wearing a top hat"><img src="assets/shark_8004.webp" alt="Hand-drawn teal and brown shark wearing a top hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn pink and red shark wearing a silver hat"><img src="assets/shark_8005.webp" alt="Hand-drawn pink and red shark wearing a silver hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn pink and yellow shark wearing an olive hat"><img src="assets/shark_8006.webp" alt="Hand-drawn pink and yellow shark wearing an olive hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn purple shark wearing a black and white hat"><img src="assets/shark_8009.webp" alt="Hand-drawn purple shark wearing a black and white hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn lavender shark wearing a blue fedora"><img src="assets/shark_8013.webp" alt="Hand-drawn lavender shark wearing a blue fedora" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn orange shark wearing a striped hat"><img src="assets/shark_8014.webp" alt="Hand-drawn orange shark wearing a striped hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn orange shark wearing a dark pirate hat"><img src="assets/shark_8015.webp" alt="Hand-drawn orange shark wearing a dark pirate hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn purple and yellow shark wearing a purple cap"><img src="assets/shark_8016.webp" alt="Hand-drawn purple and yellow shark wearing a purple cap" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn gray and purple shark wearing a brown hat"><img src="assets/shark_8017.webp" alt="Hand-drawn gray and purple shark wearing a brown hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn purple and yellow shark wearing dark glasses"><img src="assets/shark_8019.webp" alt="Hand-drawn purple and yellow shark wearing dark glasses" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn orange shark wearing a yellow chef hat"><img src="assets/shark_8020.webp" alt="Hand-drawn orange shark wearing a yellow chef hat" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn magenta and blue shark with red horns"><img src="assets/shark_8026.webp" alt="Hand-drawn magenta and blue shark with red horns" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn dark purple and pink shark wearing an orange cap"><img src="assets/shark_8027.webp" alt="Hand-drawn dark purple and pink shark wearing an orange cap" width="898" height="898" decoding="async"></button>
+      <button type="button" class="tile" aria-label="Enlarge: Hand-drawn green shark wearing a top hat"><img src="assets/shark_8030.webp" alt="Hand-drawn green shark wearing a top hat" width="898" height="898" decoding="async"></button>
+    </div>
+
+    <div class="hero-foot">
+      <p class="tagline">Each shark is a membership pass to community events, competitions and rewards.</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span>Mint is not live yet</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#mint">Mint Info</a>
+        <a class="btn btn-ghost" href="Sneaky_Sharks_Whitepaper.pdf" target="_blank" rel="noopener">White Paper</a>
+        <a class="btn btn-ghost" href="https://opensea.io/collection/sneakyshark" target="_blank" rel="noopener noreferrer">OpenSea</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="topnav" aria-label="Sections">
+    <a class="nav-brand" href="#home" aria-label="Sneaky Sharks home"><img src="assets/wave_icon.png" alt="" width="96" height="40"><span>Sneaky Sharks</span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+    <div class="nav-links">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#mint">Mint</a>
+      <a class="nav-link" href="#benefits">Benefits</a>
+      <a class="nav-link" href="#roadmap">Roadmap</a>
+      <a class="nav-link" href="#whitepaper">White Paper</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+      <a class="nav-link" href="#links">Links</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div class="about-copy">
+          <p class="kicker">The Project</p>
+          <h2 id="about-title">A Membership Pass, Drawn by Hand</h2>
+          <p class="lead">Sneaky Sharks is a collection of 9,999 uniquely hand-drawn sharks on Ethereum. Owning a shark is meant to connect you to the community, exclusive experiences, and a growing ecosystem.</p>
+          <p class="lead">The art is hand-drawn, and each shark is a unique character. Traits include clothing, accessories, colors, eyes, special tattoos and backgrounds, and each NFT has its own rarity percentage, calculated from its actual traits and collection metadata.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>9,999</dt><dd>Hand-Drawn Sharks</dd></div>
+          <div><dt>111</dt><dd>Team Mint</dd></div>
+          <div><dt>555</dt><dd>Free Mint Spots</dd></div>
+          <div><dt>9,333</dt><dd>Public Mint</dd></div>
+          <div><dt>0.02 ETH</dt><dd>Public Mint Price</dd></div>
+        </dl>
+      </div>
+
+      <div class="wrap update">
+        <p class="kicker">Latest Update</p>
+        <p class="update-copy">@Sneaky_sharks said the collection will officially go live on OpenSea. The official mint date and time will also be announced. Minting will take place exclusively on OpenSea.</p>
+        <a class="text-link" href="https://x.com/Sneaky_sharks/status/2138962154489253919" target="_blank" rel="noopener noreferrer">See the official post on X</a>
+      </div>
+
+      <div class="wrap sheet-wrap">
+        <figure class="sheet">
+          <button class="sheet-btn" type="button" id="sheet-open" aria-label="Enlarge the collection preview grid">
+            <img src="assets/collection_grid.webp" alt="Preview grid of 16 hand-drawn Sneaky Sharks" width="1254" height="1254" loading="lazy">
+          </button>
+          <figcaption>More of the collection, shown together. The full collection is 9,999 sharks.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section alt" id="mint" aria-labelledby="mint-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="kicker">Mint Structure</p>
+          <h2 id="mint-title">Three Mint Stages</h2>
+          <p class="lead">Fixed supply of 9,999 on Ethereum. Minting will take place exclusively on OpenSea. No separate whitelist mint tier.</p>
+        </div>
+
+        <div class="stages">
+          <article class="stage">
+            <p class="stage-num">Stage 01</p>
+            <h3>Team Mint</h3>
+            <p class="stage-qty">111</p>
+            <p class="stage-term">Reserved</p>
+            <p>Reserved for the project team to distribute as future rewards and for ecosystem purposes.</p>
+          </article>
+          <article class="stage">
+            <p class="stage-num">Stage 02</p>
+            <h3>Free Mint</h3>
+            <p class="stage-qty">555</p>
+            <p class="stage-term">Free, eligible wallets</p>
+            <p>Distributed free of charge to eligible wallets, with winners selected randomly under the official campaign rules.</p>
+          </article>
+          <article class="stage stage-public">
+            <p class="stage-num">Stage 03</p>
+            <h3>Public Mint</h3>
+            <p class="stage-qty">9,333</p>
+            <p class="stage-term">0.02 ETH</p>
+            <p>The remaining 9,333 NFTs will be available through the public mint at 0.02 ETH.</p>
+          </article>
+        </div>
+
+        <div class="bar" role="img" aria-label="Supply split: Team 111, Free Mint 555, Public Mint 9,333">
+          <span class="bar-team" style="width:1.11%"></span>
+          <span class="bar-free" style="width:5.55%"></span>
+          <span class="bar-public" style="width:93.34%"></span>
+        </div>
+        <ul class="legend">
+          <li><i class="sw-team"></i>Team 111</li>
+          <li><i class="sw-free"></i>Free Mint 555</li>
+          <li><i class="sw-public"></i>Public Mint 9,333</li>
+        </ul>
+
+        <div class="progress">
+          <p class="kicker center">Mint Progress</p>
+          <ol class="timeline">
+            <li><p>Wallet collection was announced complete.</p></li>
+            <li><p>@Sneaky_sharks posted that almost 1,000 wallets had been collected.</p></li>
+            <li><p>@Sneaky_sharks said the collection will officially go live on OpenSea, and that the official mint date and time will also be announced.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="kicker">Holder Benefits</p>
+          <h2 id="benefits-title">Be a Holder. Be Part of It.</h2>
+        </div>
+        <div class="benefits">
+          <article><span class="b-num">01</span><h3>Exclusive Events</h3><p>Special community events and exclusive experiences for holders.</p></article>
+          <article><span class="b-num">02</span><h3>Competitions</h3><p>Exclusive competitions and community challenges.</p></article>
+          <article><span class="b-num">03</span><h3>Special Rewards</h3><p>Special rewards and giveaways throughout the ecosystem.</p></article>
+        </div>
+        <div class="planned">
+          <article><span class="pill">Planned</span><h3>Mutant Collection Access</h3><p>Special access opportunities related to the independent Mutant Collection for eligible holders.</p></article>
+          <article><span class="pill">Planned</span><h3>Token Ecosystem Benefits</h3><p>Future token-related benefits as the Sneaky Sharks ecosystem expands.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="wrap narrow">
+        <div class="section-head center">
+          <p class="kicker">Roadmap</p>
+          <h2 id="roadmap-title">The Journey Ahead</h2>
+        </div>
+        <ol class="roadmap">
+          <li><span class="phase">01</span><div><h3>Project Foundation</h3><p>Establishing the Sneaky Sharks identity, creating the NFT collection, and preparing the initial infrastructure.</p></div></li>
+          <li><span class="phase">02</span><div><h3>Main Mint</h3><p>Launching the 9,999 NFT collection in three stages: 111 Team, 555 Free Mint, and 9,333 Public Mint.</p></div></li>
+          <li><span class="phase">03</span><div><h3>Community and Holder Benefits</h3><p>Growing the community and developing exclusive events, competitions, and rewards for holders.</p></div></li>
+          <li><span class="phase">04</span><div><h3>Mutant Collection <span class="pill">Planned</span></h3><p>A separate collection, with planned early access, exclusive pricing, and special allocation for eligible holders.</p></div></li>
+          <li><span class="phase">05</span><div><h3>SHARK Token <span class="pill">Planned</span></h3><p>The ecosystem's planned independent ERC-20 cryptocurrency on Ethereum.</p></div></li>
+          <li><span class="phase">06</span><div><h3>Ecosystem Expansion</h3><p>Expanding the Sneaky Sharks ecosystem through new experiences, opportunities, and future developments.</p></div></li>
+        </ol>
+        <p class="fine center">Planned features may change. Further details will be announced through official Sneaky Sharks channels.</p>
+      </div>
+    </section>
+
+    <section class="section" id="whitepaper" aria-labelledby="wp-title">
+      <div class="wrap wp-grid">
+        <a class="wp-cover" href="Sneaky_Sharks_Whitepaper.pdf" target="_blank" rel="noopener">
+          <img src="assets/whitepaper_cover.webp" alt="Cover of the Sneaky Sharks white paper" width="935" height="1210" loading="lazy">
+        </a>
+        <div class="wp-copy">
+          <p class="kicker">Official White Paper</p>
+          <h2 id="wp-title">Read the White Paper</h2>
+          <p>The finalized Sneaky Sharks white paper. It covers the collection, the three mint stages, holder benefits, the roadmap, and the planned Mutant Collection and SHARK token.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="Sneaky_Sharks_Whitepaper.pdf" target="_blank" rel="noopener">Open the White Paper</a>
+            <a class="btn btn-ghost" href="Sneaky_Sharks_Whitepaper.pdf" target="_blank" rel="noopener" download="Sneaky_Sharks_Whitepaper.pdf">Download the White Paper</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <div class="section-head center">
+          <p class="kicker">FAQ</p>
+          <h2 id="faq-title">Quick Answers</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What is Sneaky Sharks?</summary>
+            <p>A collection of 9,999 uniquely hand-drawn sharks on the Ethereum blockchain. Each shark is a membership pass to community events, competitions and rewards.</p>
+          </details>
+          <details>
+            <summary>Is the mint live?</summary>
+            <p>No. The mint is not live yet. @Sneaky_sharks said the collection will officially go live on OpenSea, and that the official mint date and time will also be announced. No mint date has been announced yet.</p>
+          </details>
+          <details>
+            <summary>Where does minting happen?</summary>
+            <p>Exclusively on OpenSea. @Sneaky_sharks said minting will take place exclusively on OpenSea, and on no other platforms.</p>
+          </details>
+          <details>
+            <summary>How does the mint work?</summary>
+            <p>Three stages: 111 reserved for the team, 555 free for eligible wallets, and 9,333 in the public mint at 0.02 ETH. The white paper says the 555 free mint winners are selected randomly under the official campaign rules. There is no separate whitelist mint tier.</p>
+          </details>
+          <details>
+            <summary>What is the latest wallet update?</summary>
+            <p>Wallet collection was announced complete. @Sneaky_sharks later posted that almost 1,000 wallets had been collected.</p>
+          </details>
+          <details>
+            <summary>What do holders get?</summary>
+            <p>Exclusive events, competitions and special rewards. Mutant Collection access and token benefits are planned.</p>
+          </details>
+          <details>
+            <summary>Where are the official links?</summary>
+            <p>Only the channels listed in the Official Links section: X, OpenSea and Discord. Always verify links before interacting with the project.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="security" aria-labelledby="security-title">
+      <div class="wrap narrow">
+        <div class="section-head center">
+          <p class="kicker">Security and Scam Awareness</p>
+          <h2 id="security-title">Stay Alert. Stay Safe.</h2>
+        </div>
+        <ul class="security">
+          <li>Minting will take place exclusively on OpenSea. No other platforms.</li>
+          <li>Use only official Sneaky Sharks links and announcements.</li>
+          <li>Never share your wallet recovery phrase or private keys.</li>
+          <li>Be cautious of fake accounts, impersonators, suspicious messages, and unofficial websites.</li>
+          <li>Always verify links and smart contract addresses through official project channels.</li>
+        </ul>
+        <p class="tagline-end">Stay alert. Stay safe. Stay Sneaky.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="links" aria-labelledby="links-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="kicker">Official Links</p>
+          <h2 id="links-title">Official Sneaky Sharks Channels</h2>
+        </div>
+        <div class="link-row">
+          <a class="link-item" href="https://x.com/Sneaky_sharks" target="_blank" rel="noopener noreferrer"><span class="link-name">X</span><span class="link-url">x.com/Sneaky_sharks</span></a>
+          <a class="link-item" href="https://opensea.io/collection/sneakyshark" target="_blank" rel="noopener noreferrer"><span class="link-name">OpenSea</span><span class="link-url">opensea.io/collection/sneakyshark</span></a>
+          <a class="link-item" href="https://discord.gg/MxtJ9h54m" target="_blank" rel="noopener noreferrer"><span class="link-name">Discord</span><span class="link-url">discord.gg/MxtJ9h54m</span></a>
+        </div>
+        <p class="fine center">Always verify official links before connecting your wallet or interacting with the project.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap center">
+      <div class="footer-brand"><img src="assets/wave_icon.png" alt="" width="96" height="40"><span>Sneaky Sharks</span></div>
+      <h2>Disclaimer</h2>
+      <p>This website is intended for informational purposes only and describes the current vision, plans, and development direction of the Sneaky Sharks ecosystem.</p>
+      <p>Some features and future developments described here are planned and may be subject to change. Nothing on this website should be interpreted as financial, investment, or legal advice, or as a guarantee of future value, profits, or returns.</p>
+      <p class="footer-end">Welcome to the Sneaky Sharks universe. Stay Sneaky.</p>
+    </div>
+  </footer>
+
+
+  <input class="dive-fallback-toggle" type="checkbox" id="dive-fallback" aria-label="Dive into the whirlpool to explore the sharks">
+  <div class="dive" id="dive" hidden>
+    <div class="dive-scene" id="dive-scene" role="dialog" aria-modal="true" aria-labelledby="dive-title">
+      <div class="uw-rays" aria-hidden="true"></div>
+      <div class="uw-bubbles" aria-hidden="true"></div>
+      <div class="uw-floor" aria-hidden="true"></div>
+      <div class="uw-head">
+        <p class="kicker">Underwater</p>
+        <h2 id="dive-title">Explore the Sharks</h2>
+        <p class="uw-sub">Tap a shark to take a closer look.</p>
+      </div>
+      <div class="uw-cast" id="uw-cast" aria-label="Sneaky Sharks underwater">
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_01.webp" alt="Hand-drawn shark wearing pixel glasses" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_02.webp" alt="Hand-drawn shark wearing headphones" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_03.webp" alt="Hand-drawn shark wearing a top hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_04.webp" alt="Hand-drawn shark wearing a chef hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_05.webp" alt="Hand-drawn shark wearing a sailor hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_06.webp" alt="Hand-drawn shark wearing a jester hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_07.webp" alt="Hand-drawn shark wearing a sun hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_08.webp" alt="Hand-drawn shark wearing a beret" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_09.webp" alt="Hand-drawn shark wearing a Santa hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_10.webp" alt="Hand-drawn shark wearing a red hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_11.webp" alt="Hand-drawn shark wearing a sun hat on a pale background" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_12.webp" alt="Hand-drawn orange shark wearing a blue hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_13.webp" alt="Hand-drawn purple shark with a long red tongue" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_14.webp" alt="Hand-drawn yellow shark wearing a small yellow hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_15.webp" alt="Hand-drawn yellow shark wearing a purple cap" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_16.webp" alt="Hand-drawn green shark wearing dark glasses" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_17.webp" alt="Hand-drawn brown shark wearing a beige cap" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_18.webp" alt="Hand-drawn blue shark wearing a yellow sun hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_19.webp" alt="Hand-drawn red and white shark wearing a dark magenta cap" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_20.webp" alt="Hand-drawn red shark wearing a black and white checkered hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_21.webp" alt="Hand-drawn purple and yellow shark wearing a yellow sun hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_22.webp" alt="Hand-drawn teal and brown shark wearing a top hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_23.webp" alt="Hand-drawn pink and red shark wearing a silver hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_24.webp" alt="Hand-drawn pink and yellow shark wearing an olive hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_25.webp" alt="Hand-drawn purple shark wearing a black and white hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_26.webp" alt="Hand-drawn lavender shark wearing a blue fedora" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_27.webp" alt="Hand-drawn orange shark wearing a striped hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_28.webp" alt="Hand-drawn orange shark wearing a dark pirate hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_29.webp" alt="Hand-drawn purple and yellow shark wearing a purple cap" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_30.webp" alt="Hand-drawn gray and purple shark wearing a brown hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_31.webp" alt="Hand-drawn purple and yellow shark wearing dark glasses" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_32.webp" alt="Hand-drawn orange shark wearing a yellow chef hat" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_33.webp" alt="Hand-drawn magenta and blue shark with red horns" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_34.webp" alt="Hand-drawn dark purple and pink shark wearing an orange cap" loading="lazy" decoding="async"></span>
+        <span class="uw-shark fallback-shark"><img src="assets/fallback_35.webp" alt="Hand-drawn green shark wearing a top hat" loading="lazy" decoding="async"></span>
+      </div>
+      <button class="btn btn-gold uw-back" id="surface" type="button">Back to the surface</button>
+      <label class="btn btn-gold uw-back fallback-back" for="dive-fallback">Back to the surface</label>
+    </div>
+    <div class="dive-fx" aria-hidden="true">
+      <div class="dive-vortex"><svg class="whirl-svg vortex-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="vortex-w" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000308"/><stop offset="0.18" stop-color="#02182a"/><stop offset="0.45" stop-color="#07507a"/><stop offset="0.78" stop-color="#1f93ba"/><stop offset="0.95" stop-color="#7fd8ec"/><stop offset="1" stop-color="#c8f3fb"/></radialGradient><linearGradient id="vortex-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="1" stop-color="#bff0fb" stop-opacity="0.55"/></linearGradient></defs><circle cx="50" cy="50" r="50" fill="url(#vortex-w)"/><path d="M 55.53 50.37 L 55.77 50.69 L 55.98 51.01 L 56.17 51.37 L 56.34 51.74 L 56.48 52.14 L 56.60 52.55 L 56.69 52.99 L 56.76 53.44 L 56.79 53.91 L 56.79 54.39 L 56.76 54.88 L 56.70 55.38 L 56.60 55.89 L 56.46 56.40 L 56.29 56.91 L 56.08 57.43 L 55.84 57.93 L 55.55 58.44 L 55.23 58.93 L 54.88 59.42 L 54.48 59.89 L 54.05 60.34 L 53.58 60.77 L 53.08 61.19 L 52.54 61.58 L 51.97 61.94 L 51.37 62.28 L 50.74 62.58 L 50.08 62.85 L 49.40 63.09 L 48.68 63.29 L 47.95 63.45 L 47.20 63.56 L 46.42 63.64 L 45.64 63.67 L 44.83 63.65 L 44.02 63.59 L 43.21 63.48 L 42.38 63.31 L 41.56 63.10 L 40.73 62.84 L 39.91 62.53 L 39.10 62.16 L 38.30 61.75 L 37.52 61.28 L 36.75 60.76 L 36.00 60.19 L 35.27 59.58 L 34.57 58.91 L 33.91 58.19 L 33.27 57.43 L 32.67 56.63 L 32.11 55.78 L 31.59 54.89 L 31.12 53.96 L 30.69 53.00 L 30.32 52.00 L 29.99 50.97 L 29.72 49.91 L 29.51 48.83 L 29.36 47.72 L 29.27 46.59 L 29.23 45.45 L 29.27 44.29 L 29.37 43.13 L 29.53 41.96 L 29.76 40.79 L 30.06 39.62 L 30.42 38.45 L 30.86 37.30 L 31.36 36.16 L 31.93 35.04 L 32.56 33.94 L 33.27 32.86 L 34.04 31.82 L 34.87 30.81 L 35.76 29.84 L 36.72 28.91 L 37.73 28.02 L 38.81 27.18 L 39.93 26.40 L 41.11 25.67 L 42.34 25.00 L 43.61 24.40 L 44.93 23.85 L 46.29 23.38 L 47.68 22.98 L 49.10 22.65 L 50.55 22.40 L 52.03 22.23 L 53.53 22.13 L 55.04 22.12 L 56.56 22.19 L 58.09 22.34 L 59.63 22.58 L 61.16 22.90 L 62.68 23.31 L 64.19 23.81 L 65.68 24.39 L 67.15 25.05 L 68.59 25.80 L 70.01 26.64 L 71.38 27.55 L 72.71 28.55 L 74.00 29.63 L 75.24 30.78 L 76.42 32.01 L 77.54 33.30 L 78.60 34.67 L 79.59 36.10 L 80.51 37.60 L 81.35 39.15 L 82.11 40.76 L 82.79 42.42 L 83.38 44.12 L 83.89 45.87 L 84.30 47.65 L 84.61 49.46 L 84.83 51.31 L 84.96 53.17 L 84.98 55.05 L 84.90 56.94 L 84.71 58.84 L 84.43 60.73 L 84.04 62.63 L 83.54 64.51 L 82.94 66.37 L 82.24 68.21 L 81.43 70.02 L 80.52 71.79 L 79.51 73.53 L 78.41 75.21 L 77.20 76.85 L 75.90 78.43 L 74.51 79.95 L 73.04 81.40 L 71.47 82.77 L 69.83 84.07 L 68.11 85.29 L 66.31 86.41 L 64.45 87.45 L 62.52 88.39 L 60.53 89.23 L 58.49 89.97 L 56.40 90.60 L 54.26 91.11 L 52.09 91.52 L 49.89 91.81 L 47.66 91.99 L 45.42 92.04 L 43.16 91.98 L 40.90 91.79 L 38.63 91.48 L 36.38 91.04 L 34.14 90.49 L 31.92 89.81 L 29.72 89.00 L 27.57 88.08 L 25.45 87.04 L 23.28 85.82 L 19.12 93.46 L 21.52 94.73 L 24.08 95.92 L 26.69 96.96 L 29.33 97.86 L 32.00 98.61 L 34.69 99.21 L 37.39 99.66 L 40.10 99.97 L 42.81 100.12 L 45.50 100.14 L 48.18 100.01 L 50.83 99.73 L 53.44 99.32 L 56.02 98.77 L 58.54 98.09 L 61.02 97.28 L 63.42 96.34 L 65.76 95.29 L 68.03 94.11 L 70.22 92.82 L 72.32 91.43 L 74.33 89.93 L 76.24 88.34 L 78.06 86.66 L 79.77 84.89 L 81.37 83.05 L 82.87 81.13 L 84.24 79.15 L 85.51 77.11 L 86.65 75.02 L 87.67 72.89 L 88.57 70.72 L 89.34 68.52 L 90.00 66.29 L 90.52 64.05 L 90.93 61.80 L 91.20 59.55 L 91.36 57.30 L 91.39 55.06 L 91.31 52.83 L 91.10 50.63 L 90.78 48.46 L 90.35 46.33 L 89.80 44.24 L 89.15 42.19 L 88.39 40.20 L 87.54 38.26 L 86.58 36.39 L 85.54 34.59 L 84.41 32.86 L 83.19 31.20 L 81.90 29.63 L 80.53 28.14 L 79.10 26.73 L 77.60 25.42 L 76.05 24.20 L 74.44 23.07 L 72.79 22.04 L 71.10 21.11 L 69.38 20.28 L 67.63 19.55 L 65.85 18.92 L 64.06 18.39 L 62.26 17.96 L 60.45 17.64 L 58.64 17.42 L 56.84 17.29 L 55.05 17.27 L 53.27 17.34 L 51.52 17.50 L 49.80 17.76 L 48.10 18.11 L 46.45 18.55 L 44.83 19.07 L 43.26 19.68 L 41.74 20.36 L 40.27 21.12 L 38.86 21.95 L 37.51 22.85 L 36.22 23.81 L 35.00 24.83 L 33.85 25.91 L 32.77 27.03 L 31.77 28.21 L 30.83 29.42 L 29.98 30.67 L 29.20 31.95 L 28.50 33.26 L 27.89 34.60 L 27.35 35.95 L 26.89 37.31 L 26.51 38.68 L 26.21 40.06 L 26.00 41.43 L 25.85 42.81 L 25.79 44.17 L 25.80 45.51 L 25.89 46.84 L 26.05 48.15 L 26.27 49.44 L 26.57 50.69 L 26.93 51.91 L 27.35 53.09 L 27.83 54.24 L 28.37 55.34 L 28.97 56.40 L 29.61 57.41 L 30.30 58.37 L 31.04 59.28 L 31.81 60.13 L 32.62 60.93 L 33.46 61.67 L 34.34 62.35 L 35.23 62.98 L 36.15 63.54 L 37.09 64.05 L 38.04 64.49 L 39.00 64.87 L 39.97 65.20 L 40.94 65.46 L 41.91 65.66 L 42.87 65.81 L 43.83 65.90 L 44.78 65.93 L 45.71 65.91 L 46.62 65.83 L 47.52 65.70 L 48.39 65.52 L 49.24 65.30 L 50.05 65.03 L 50.84 64.72 L 51.59 64.37 L 52.31 63.98 L 52.99 63.55 L 53.64 63.10 L 54.24 62.61 L 54.81 62.10 L 55.33 61.56 L 55.80 61.01 L 56.24 60.43 L 56.63 59.85 L 56.98 59.25 L 57.28 58.64 L 57.54 58.03 L 57.75 57.41 L 57.93 56.80 L 58.06 56.18 L 58.14 55.58 L 58.19 54.98 L 58.20 54.39 L 58.17 53.82 L 58.10 53.26 L 58.00 52.73 L 57.86 52.21 L 57.69 51.71 L 57.50 51.24 L 57.27 50.79 L 57.02 50.37 L 56.75 49.98 L 56.47 49.63 Z" fill="url(#vortex-a)" opacity="0.9"/><path d="M 46.92 54.60 L 46.52 54.65 L 46.13 54.67 L 45.73 54.66 L 45.32 54.62 L 44.91 54.55 L 44.49 54.44 L 44.06 54.30 L 43.64 54.13 L 43.22 53.93 L 42.80 53.69 L 42.39 53.41 L 41.99 53.11 L 41.60 52.77 L 41.23 52.40 L 40.87 51.99 L 40.53 51.56 L 40.21 51.09 L 39.92 50.59 L 39.65 50.07 L 39.41 49.52 L 39.20 48.94 L 39.02 48.34 L 38.88 47.72 L 38.77 47.07 L 38.70 46.41 L 38.67 45.74 L 38.68 45.05 L 38.73 44.35 L 38.83 43.64 L 38.97 42.93 L 39.15 42.22 L 39.38 41.50 L 39.66 40.79 L 39.98 40.08 L 40.35 39.39 L 40.76 38.70 L 41.22 38.03 L 41.73 37.38 L 42.28 36.75 L 42.87 36.14 L 43.51 35.55 L 44.19 35.00 L 44.91 34.48 L 45.68 34.00 L 46.47 33.55 L 47.31 33.14 L 48.17 32.78 L 49.07 32.46 L 50.00 32.19 L 50.95 31.96 L 51.93 31.79 L 52.92 31.68 L 53.94 31.62 L 54.97 31.61 L 56.01 31.67 L 57.06 31.78 L 58.11 31.95 L 59.16 32.19 L 60.21 32.48 L 61.26 32.84 L 62.30 33.26 L 63.32 33.75 L 64.32 34.29 L 65.31 34.90 L 66.27 35.57 L 67.20 36.29 L 68.10 37.08 L 68.96 37.92 L 69.79 38.82 L 70.57 39.77 L 71.31 40.78 L 71.99 41.83 L 72.63 42.93 L 73.21 44.08 L 73.73 45.26 L 74.19 46.49 L 74.58 47.75 L 74.91 49.05 L 75.17 50.37 L 75.36 51.71 L 75.47 53.08 L 75.51 54.47 L 75.48 55.86 L 75.37 57.27 L 75.18 58.68 L 74.91 60.09 L 74.56 61.50 L 74.13 62.90 L 73.62 64.28 L 73.04 65.65 L 72.37 66.99 L 71.63 68.31 L 70.80 69.59 L 69.91 70.84 L 68.93 72.05 L 67.89 73.21 L 66.77 74.32 L 65.59 75.38 L 64.34 76.39 L 63.03 77.33 L 61.66 78.20 L 60.23 79.01 L 58.75 79.74 L 57.22 80.40 L 55.64 80.97 L 54.03 81.47 L 52.37 81.88 L 50.69 82.20 L 48.98 82.43 L 47.24 82.57 L 45.49 82.62 L 43.72 82.57 L 41.95 82.43 L 40.17 82.19 L 38.40 81.85 L 36.64 81.41 L 34.89 80.88 L 33.16 80.24 L 31.45 79.51 L 29.78 78.69 L 28.14 77.77 L 26.54 76.75 L 24.99 75.64 L 23.49 74.45 L 22.05 73.16 L 20.67 71.79 L 19.36 70.34 L 18.11 68.82 L 16.95 67.21 L 15.87 65.54 L 14.87 63.80 L 13.96 61.99 L 13.14 60.13 L 12.43 58.22 L 11.81 56.26 L 11.29 54.25 L 10.88 52.21 L 10.58 50.14 L 10.39 48.04 L 10.31 45.92 L 10.34 43.79 L 10.50 41.65 L 10.76 39.50 L 11.15 37.37 L 11.65 35.24 L 12.26 33.13 L 13.00 31.05 L 13.84 29.00 L 14.81 26.98 L 15.88 25.01 L 17.07 23.09 L 18.36 21.22 L 19.76 19.42 L 21.27 17.68 L 22.87 16.02 L 24.57 14.44 L 26.36 12.94 L 28.24 11.53 L 30.20 10.22 L 32.34 8.95 L 27.80 1.52 L 25.50 2.97 L 23.19 4.59 L 20.99 6.33 L 18.89 8.17 L 16.91 10.11 L 15.04 12.14 L 13.30 14.25 L 11.68 16.45 L 10.19 18.71 L 8.83 21.04 L 7.60 23.42 L 6.51 25.85 L 5.56 28.32 L 4.75 30.83 L 4.08 33.35 L 3.55 35.90 L 3.15 38.45 L 2.90 41.01 L 2.78 43.56 L 2.81 46.10 L 2.96 48.62 L 3.25 51.10 L 3.68 53.56 L 4.23 55.97 L 4.90 58.34 L 5.69 60.65 L 6.61 62.90 L 7.63 65.08 L 8.77 67.19 L 10.00 69.23 L 11.34 71.18 L 12.77 73.04 L 14.29 74.81 L 15.89 76.49 L 17.57 78.07 L 19.32 79.54 L 21.13 80.91 L 23.00 82.17 L 24.93 83.32 L 26.89 84.36 L 28.90 85.28 L 30.94 86.09 L 33.01 86.78 L 35.09 87.35 L 37.19 87.81 L 39.29 88.15 L 41.40 88.38 L 43.49 88.49 L 45.58 88.48 L 47.64 88.37 L 49.68 88.14 L 51.70 87.81 L 53.67 87.37 L 55.60 86.83 L 57.49 86.19 L 59.32 85.46 L 61.10 84.63 L 62.82 83.72 L 64.47 82.72 L 66.05 81.64 L 67.56 80.49 L 68.99 79.27 L 70.35 77.98 L 71.62 76.63 L 72.80 75.23 L 73.90 73.78 L 74.91 72.28 L 75.82 70.74 L 76.65 69.17 L 77.38 67.57 L 78.02 65.94 L 78.56 64.30 L 79.01 62.65 L 79.37 60.99 L 79.63 59.32 L 79.80 57.67 L 79.87 56.02 L 79.86 54.38 L 79.76 52.76 L 79.57 51.16 L 79.29 49.60 L 78.94 48.06 L 78.50 46.56 L 77.99 45.11 L 77.41 43.69 L 76.75 42.33 L 76.03 41.01 L 75.24 39.75 L 74.40 38.55 L 73.50 37.41 L 72.54 36.33 L 71.55 35.32 L 70.50 34.37 L 69.42 33.49 L 68.30 32.69 L 67.16 31.95 L 65.98 31.29 L 64.79 30.70 L 63.58 30.18 L 62.35 29.73 L 61.12 29.36 L 59.88 29.06 L 58.65 28.84 L 57.41 28.68 L 56.19 28.60 L 54.98 28.59 L 53.78 28.64 L 52.60 28.76 L 51.45 28.94 L 50.32 29.18 L 49.22 29.48 L 48.16 29.84 L 47.13 30.26 L 46.14 30.72 L 45.19 31.24 L 44.29 31.80 L 43.43 32.40 L 42.62 33.04 L 41.85 33.71 L 41.14 34.42 L 40.48 35.16 L 39.87 35.92 L 39.32 36.71 L 38.82 37.51 L 38.37 38.33 L 37.98 39.16 L 37.64 40.00 L 37.36 40.84 L 37.13 41.69 L 36.96 42.53 L 36.83 43.37 L 36.76 44.20 L 36.74 45.01 L 36.77 45.82 L 36.84 46.60 L 36.96 47.37 L 37.12 48.11 L 37.32 48.83 L 37.56 49.52 L 37.84 50.19 L 38.16 50.82 L 38.50 51.42 L 38.88 51.99 L 39.28 52.52 L 39.70 53.01 L 40.15 53.47 L 40.62 53.88 L 41.10 54.26 L 41.59 54.60 L 42.10 54.90 L 42.61 55.16 L 43.12 55.38 L 43.64 55.56 L 44.16 55.70 L 44.67 55.81 L 45.18 55.87 L 45.68 55.90 L 46.17 55.90 L 46.64 55.86 L 47.08 55.79 Z" fill="url(#vortex-a)" opacity="0.9"/><path d="M 47.56 45.03 L 47.71 44.66 L 47.89 44.31 L 48.10 43.97 L 48.34 43.64 L 48.61 43.32 L 48.91 43.01 L 49.24 42.71 L 49.60 42.43 L 49.99 42.16 L 50.41 41.92 L 50.85 41.70 L 51.31 41.51 L 51.80 41.34 L 52.31 41.20 L 52.84 41.09 L 53.39 41.02 L 53.95 40.98 L 54.53 40.97 L 55.12 41.00 L 55.72 41.07 L 56.32 41.18 L 56.93 41.32 L 57.54 41.51 L 58.15 41.74 L 58.76 42.01 L 59.36 42.32 L 59.95 42.67 L 60.53 43.07 L 61.09 43.50 L 61.64 43.98 L 62.16 44.50 L 62.67 45.05 L 63.15 45.65 L 63.60 46.28 L 64.02 46.95 L 64.40 47.65 L 64.75 48.38 L 65.07 49.15 L 65.34 49.94 L 65.57 50.76 L 65.75 51.60 L 65.89 52.47 L 65.98 53.36 L 66.02 54.26 L 66.01 55.17 L 65.95 56.10 L 65.83 57.03 L 65.66 57.97 L 65.43 58.90 L 65.14 59.84 L 64.80 60.77 L 64.41 61.69 L 63.95 62.60 L 63.44 63.50 L 62.87 64.37 L 62.25 65.22 L 61.57 66.05 L 60.84 66.84 L 60.06 67.60 L 59.23 68.33 L 58.35 69.02 L 57.42 69.66 L 56.44 70.26 L 55.42 70.81 L 54.37 71.31 L 53.27 71.75 L 52.14 72.14 L 50.98 72.46 L 49.79 72.73 L 48.57 72.93 L 47.33 73.06 L 46.08 73.13 L 44.81 73.13 L 43.53 73.06 L 42.24 72.92 L 40.95 72.70 L 39.66 72.41 L 38.37 72.05 L 37.10 71.61 L 35.84 71.10 L 34.59 70.52 L 33.37 69.86 L 32.18 69.13 L 31.02 68.33 L 29.89 67.46 L 28.81 66.53 L 27.76 65.52 L 26.77 64.45 L 25.82 63.32 L 24.93 62.13 L 24.10 60.88 L 23.33 59.58 L 22.63 58.22 L 22.00 56.82 L 21.44 55.37 L 20.96 53.89 L 20.55 52.36 L 20.22 50.81 L 19.98 49.23 L 19.82 47.62 L 19.75 45.99 L 19.77 44.36 L 19.87 42.71 L 20.07 41.05 L 20.36 39.40 L 20.74 37.75 L 21.21 36.12 L 21.77 34.50 L 22.42 32.90 L 23.17 31.32 L 24.01 29.78 L 24.93 28.28 L 25.94 26.81 L 27.04 25.40 L 28.22 24.03 L 29.48 22.72 L 30.82 21.47 L 32.23 20.29 L 33.71 19.18 L 35.27 18.14 L 36.88 17.18 L 38.56 16.31 L 40.30 15.52 L 42.08 14.82 L 43.92 14.21 L 45.79 13.70 L 47.70 13.29 L 49.65 12.98 L 51.62 12.77 L 53.61 12.67 L 55.62 12.68 L 57.63 12.79 L 59.65 13.02 L 61.67 13.35 L 63.68 13.80 L 65.67 14.35 L 67.65 15.02 L 69.59 15.79 L 71.51 16.68 L 73.38 17.67 L 75.21 18.76 L 76.99 19.97 L 78.71 21.27 L 80.37 22.67 L 81.96 24.16 L 83.48 25.75 L 84.91 27.43 L 86.27 29.19 L 87.53 31.03 L 88.70 32.95 L 89.77 34.94 L 90.74 36.99 L 91.60 39.11 L 92.36 41.28 L 92.99 43.50 L 93.52 45.76 L 93.92 48.06 L 94.20 50.39 L 94.35 52.74 L 94.38 55.23 L 103.08 55.01 L 102.98 52.29 L 102.73 49.49 L 102.33 46.71 L 101.78 43.97 L 101.10 41.29 L 100.27 38.66 L 99.31 36.09 L 98.22 33.59 L 97.00 31.17 L 95.67 28.82 L 94.22 26.57 L 92.66 24.41 L 90.99 22.36 L 89.23 20.40 L 87.38 18.55 L 85.44 16.82 L 83.42 15.20 L 81.34 13.70 L 79.18 12.33 L 76.98 11.08 L 74.72 9.96 L 72.42 8.97 L 70.08 8.10 L 67.72 7.37 L 65.33 6.77 L 62.93 6.31 L 60.53 5.97 L 58.12 5.77 L 55.73 5.69 L 53.35 5.75 L 50.99 5.93 L 48.66 6.24 L 46.37 6.67 L 44.11 7.22 L 41.91 7.88 L 39.76 8.66 L 37.67 9.54 L 35.64 10.53 L 33.68 11.62 L 31.80 12.81 L 30.00 14.09 L 28.28 15.45 L 26.65 16.89 L 25.11 18.41 L 23.66 20.00 L 22.31 21.65 L 21.07 23.36 L 19.92 25.12 L 18.88 26.93 L 17.95 28.78 L 17.13 30.66 L 16.41 32.56 L 15.80 34.49 L 15.30 36.44 L 14.91 38.39 L 14.63 40.35 L 14.46 42.30 L 14.39 44.24 L 14.43 46.17 L 14.57 48.08 L 14.81 49.96 L 15.16 51.81 L 15.59 53.63 L 16.13 55.40 L 16.75 57.13 L 17.46 58.81 L 18.25 60.43 L 19.13 62.00 L 20.08 63.50 L 21.10 64.93 L 22.18 66.29 L 23.33 67.58 L 24.54 68.80 L 25.80 69.94 L 27.11 71.00 L 28.46 71.97 L 29.85 72.86 L 31.28 73.67 L 32.73 74.39 L 34.21 75.02 L 35.70 75.57 L 37.21 76.03 L 38.72 76.40 L 40.24 76.69 L 41.76 76.89 L 43.27 77.00 L 44.77 77.04 L 46.25 76.98 L 47.72 76.85 L 49.15 76.64 L 50.56 76.36 L 51.94 76.00 L 53.28 75.57 L 54.58 75.07 L 55.84 74.51 L 57.05 73.88 L 58.21 73.20 L 59.32 72.46 L 60.38 71.67 L 61.38 70.83 L 62.31 69.95 L 63.19 69.03 L 64.00 68.07 L 64.75 67.08 L 65.44 66.06 L 66.06 65.02 L 66.61 63.95 L 67.10 62.88 L 67.52 61.79 L 67.87 60.69 L 68.15 59.59 L 68.38 58.49 L 68.53 57.39 L 68.62 56.30 L 68.65 55.22 L 68.62 54.16 L 68.53 53.11 L 68.38 52.09 L 68.18 51.09 L 67.92 50.12 L 67.61 49.18 L 67.25 48.27 L 66.85 47.39 L 66.41 46.56 L 65.92 45.76 L 65.40 45.01 L 64.84 44.30 L 64.25 43.63 L 63.63 43.01 L 62.99 42.44 L 62.33 41.91 L 61.65 41.44 L 60.95 41.01 L 60.24 40.63 L 59.52 40.30 L 58.80 40.02 L 58.08 39.79 L 57.35 39.61 L 56.63 39.47 L 55.92 39.38 L 55.21 39.33 L 54.52 39.33 L 53.84 39.37 L 53.18 39.46 L 52.54 39.58 L 51.92 39.74 L 51.33 39.93 L 50.76 40.16 L 50.22 40.42 L 49.71 40.70 L 49.23 41.02 L 48.78 41.35 L 48.36 41.71 L 47.98 42.09 L 47.64 42.48 L 47.32 42.89 L 47.05 43.31 L 46.81 43.73 L 46.61 44.17 L 46.44 44.58 Z" fill="url(#vortex-a)" opacity="0.9"/><path d="M 52.19 53.09 L 52.13 53.44 L 52.04 53.78 L 51.92 54.12 L 51.76 54.47 L 51.57 54.80 L 51.34 55.13 L 51.07 55.45 L 50.77 55.76 L 50.44 56.05 L 50.07 56.32 L 49.67 56.56 L 49.24 56.78 L 48.78 56.97 L 48.30 57.13 L 47.79 57.25 L 47.25 57.34 L 46.70 57.39 L 46.13 57.39 L 45.55 57.36 L 44.96 57.28 L 44.36 57.15 L 43.75 56.97 L 43.15 56.75 L 42.55 56.48 L 41.96 56.16 L 41.38 55.79 L 40.82 55.37 L 40.28 54.90 L 39.75 54.38 L 39.26 53.82 L 38.80 53.21 L 38.37 52.56 L 37.98 51.87 L 37.63 51.14 L 37.33 50.38 L 37.08 49.57 L 36.88 48.74 L 36.73 47.89 L 36.64 47.00 L 36.61 46.10 L 36.64 45.19 L 36.73 44.26 L 36.89 43.33 L 37.11 42.39 L 37.40 41.45 L 37.76 40.53 L 38.18 39.61 L 38.68 38.71 L 39.24 37.83 L 39.86 36.98 L 40.55 36.16 L 41.31 35.38 L 42.13 34.63 L 43.00 33.94 L 43.93 33.29 L 44.92 32.70 L 45.96 32.16 L 47.04 31.69 L 48.17 31.29 L 49.34 30.96 L 50.54 30.70 L 51.77 30.52 L 53.03 30.41 L 54.30 30.39 L 55.60 30.45 L 56.90 30.60 L 58.20 30.84 L 59.50 31.16 L 60.79 31.57 L 62.07 32.08 L 63.32 32.66 L 64.55 33.34 L 65.75 34.11 L 66.90 34.95 L 68.01 35.89 L 69.07 36.90 L 70.08 37.99 L 71.02 39.15 L 71.89 40.39 L 72.69 41.70 L 73.41 43.06 L 74.05 44.49 L 74.60 45.97 L 75.06 47.49 L 75.42 49.06 L 75.69 50.66 L 75.85 52.29 L 75.91 53.95 L 75.86 55.62 L 75.70 57.30 L 75.43 58.98 L 75.05 60.66 L 74.56 62.33 L 73.96 63.97 L 73.25 65.59 L 72.43 67.17 L 71.50 68.72 L 70.47 70.21 L 69.33 71.64 L 68.09 73.01 L 66.76 74.31 L 65.33 75.54 L 63.81 76.67 L 62.22 77.72 L 60.54 78.67 L 58.79 79.52 L 56.98 80.27 L 55.11 80.90 L 53.19 81.41 L 51.22 81.80 L 49.21 82.07 L 47.18 82.22 L 45.13 82.23 L 43.06 82.11 L 40.99 81.86 L 38.92 81.47 L 36.87 80.95 L 34.84 80.29 L 32.84 79.50 L 30.88 78.58 L 28.97 77.52 L 27.12 76.34 L 25.33 75.04 L 23.62 73.61 L 21.99 72.06 L 20.45 70.41 L 19.00 68.64 L 17.67 66.78 L 16.44 64.82 L 15.34 62.77 L 14.36 60.65 L 13.52 58.45 L 12.81 56.18 L 12.24 53.86 L 11.81 51.49 L 11.54 49.09 L 11.42 46.65 L 11.45 44.20 L 11.64 41.74 L 11.99 39.28 L 12.50 36.83 L 13.16 34.40 L 13.98 32.01 L 14.96 29.65 L 16.10 27.35 L 17.38 25.11 L 18.82 22.95 L 20.39 20.86 L 22.11 18.87 L 23.96 16.98 L 25.94 15.20 L 28.04 13.54 L 30.25 12.01 L 32.57 10.61 L 34.99 9.35 L 37.50 8.25 L 40.09 7.30 L 42.75 6.51 L 45.46 5.88 L 48.28 5.42 L 47.82 2.66 L 44.92 3.15 L 42.03 3.83 L 39.21 4.68 L 36.47 5.70 L 33.80 6.89 L 31.24 8.24 L 28.78 9.74 L 26.43 11.38 L 24.21 13.16 L 22.11 15.06 L 20.16 17.08 L 18.34 19.21 L 16.67 21.44 L 15.16 23.75 L 13.81 26.14 L 12.61 28.59 L 11.58 31.10 L 10.72 33.65 L 10.03 36.24 L 9.50 38.85 L 9.14 41.47 L 8.96 44.09 L 8.93 46.71 L 9.08 49.30 L 9.38 51.86 L 9.85 54.37 L 10.47 56.84 L 11.24 59.25 L 12.15 61.59 L 13.21 63.85 L 14.40 66.02 L 15.71 68.10 L 17.14 70.08 L 18.69 71.95 L 20.34 73.70 L 22.09 75.34 L 23.92 76.85 L 25.84 78.23 L 27.82 79.47 L 29.86 80.58 L 31.96 81.55 L 34.10 82.38 L 36.26 83.07 L 38.46 83.61 L 40.66 84.01 L 42.87 84.27 L 45.08 84.38 L 47.27 84.35 L 49.44 84.19 L 51.57 83.89 L 53.67 83.45 L 55.72 82.89 L 57.71 82.20 L 59.64 81.40 L 61.50 80.48 L 63.28 79.45 L 64.98 78.32 L 66.59 77.09 L 68.10 75.78 L 69.52 74.38 L 70.83 72.90 L 72.03 71.36 L 73.13 69.76 L 74.11 68.11 L 74.97 66.41 L 75.72 64.67 L 76.35 62.91 L 76.86 61.12 L 77.25 59.33 L 77.52 57.52 L 77.68 55.73 L 77.72 53.94 L 77.64 52.17 L 77.45 50.42 L 77.16 48.71 L 76.75 47.03 L 76.25 45.40 L 75.65 43.83 L 74.95 42.31 L 74.16 40.85 L 73.30 39.46 L 72.35 38.14 L 71.33 36.90 L 70.24 35.74 L 69.10 34.67 L 67.90 33.68 L 66.65 32.78 L 65.36 31.97 L 64.03 31.26 L 62.68 30.64 L 61.30 30.11 L 59.91 29.68 L 58.51 29.35 L 57.11 29.11 L 55.71 28.97 L 54.32 28.91 L 52.95 28.95 L 51.60 29.07 L 50.27 29.28 L 48.98 29.58 L 47.73 29.95 L 46.52 30.40 L 45.36 30.92 L 44.25 31.50 L 43.19 32.16 L 42.19 32.86 L 41.26 33.63 L 40.39 34.44 L 39.58 35.30 L 38.85 36.19 L 38.18 37.12 L 37.59 38.08 L 37.07 39.05 L 36.62 40.05 L 36.25 41.06 L 35.95 42.08 L 35.72 43.10 L 35.56 44.11 L 35.47 45.12 L 35.46 46.11 L 35.51 47.09 L 35.62 48.05 L 35.79 48.98 L 36.03 49.88 L 36.32 50.74 L 36.66 51.58 L 37.05 52.37 L 37.49 53.11 L 37.97 53.82 L 38.48 54.47 L 39.03 55.08 L 39.61 55.63 L 40.22 56.13 L 40.85 56.58 L 41.49 56.97 L 42.15 57.31 L 42.81 57.60 L 43.48 57.83 L 44.15 58.01 L 44.82 58.14 L 45.47 58.21 L 46.12 58.24 L 46.75 58.22 L 47.36 58.15 L 47.95 58.04 L 48.52 57.89 L 49.06 57.70 L 49.57 57.47 L 50.05 57.21 L 50.49 56.92 L 50.90 56.61 L 51.27 56.27 L 51.60 55.91 L 51.89 55.54 L 52.14 55.15 L 52.35 54.76 L 52.52 54.36 L 52.65 53.96 L 52.74 53.56 L 52.78 53.18 Z" fill="#ffffff" opacity="0.55"/><path d="M 46.23 50.35 L 45.95 50.13 L 45.70 49.88 L 45.47 49.60 L 45.25 49.29 L 45.06 48.96 L 44.88 48.59 L 44.74 48.20 L 44.63 47.79 L 44.54 47.36 L 44.49 46.90 L 44.48 46.44 L 44.51 45.95 L 44.57 45.46 L 44.68 44.96 L 44.83 44.46 L 45.02 43.95 L 45.25 43.45 L 45.53 42.95 L 45.85 42.47 L 46.22 41.99 L 46.63 41.54 L 47.08 41.10 L 47.58 40.69 L 48.11 40.31 L 48.69 39.96 L 49.30 39.64 L 49.94 39.37 L 50.62 39.13 L 51.33 38.94 L 52.06 38.79 L 52.82 38.69 L 53.59 38.65 L 54.39 38.66 L 55.19 38.72 L 56.01 38.84 L 56.83 39.02 L 57.65 39.26 L 58.47 39.56 L 59.27 39.93 L 60.07 40.35 L 60.85 40.83 L 61.61 41.38 L 62.34 41.98 L 63.04 42.64 L 63.70 43.36 L 64.33 44.14 L 64.91 44.96 L 65.44 45.84 L 65.92 46.76 L 66.34 47.73 L 66.71 48.74 L 67.01 49.78 L 67.24 50.86 L 67.41 51.97 L 67.50 53.10 L 67.52 54.25 L 67.47 55.42 L 67.33 56.59 L 67.12 57.77 L 66.82 58.95 L 66.45 60.12 L 65.99 61.28 L 65.45 62.42 L 64.83 63.53 L 64.13 64.62 L 63.35 65.67 L 62.50 66.68 L 61.56 67.64 L 60.56 68.56 L 59.49 69.41 L 58.35 70.20 L 57.15 70.93 L 55.89 71.58 L 54.58 72.16 L 53.22 72.66 L 51.81 73.07 L 50.36 73.39 L 48.88 73.62 L 47.38 73.76 L 45.85 73.80 L 44.30 73.74 L 42.75 73.58 L 41.19 73.32 L 39.64 72.96 L 38.10 72.49 L 36.58 71.91 L 35.09 71.24 L 33.63 70.46 L 32.20 69.58 L 30.83 68.61 L 29.50 67.53 L 28.24 66.37 L 27.04 65.11 L 25.92 63.77 L 24.87 62.34 L 23.91 60.84 L 23.04 59.26 L 22.27 57.62 L 21.59 55.92 L 21.02 54.16 L 20.57 52.35 L 20.22 50.51 L 19.99 48.63 L 19.88 46.72 L 19.90 44.79 L 20.04 42.85 L 20.30 40.91 L 20.69 38.98 L 21.20 37.05 L 21.85 35.15 L 22.62 33.28 L 23.51 31.45 L 24.53 29.67 L 25.66 27.94 L 26.92 26.27 L 28.29 24.67 L 29.76 23.16 L 31.35 21.73 L 33.03 20.39 L 34.81 19.15 L 36.68 18.03 L 38.63 17.01 L 40.65 16.12 L 42.75 15.35 L 44.90 14.71 L 47.10 14.20 L 49.35 13.83 L 51.63 13.61 L 53.94 13.53 L 56.27 13.60 L 58.60 13.81 L 60.93 14.18 L 63.24 14.70 L 65.54 15.36 L 67.80 16.18 L 70.02 17.15 L 72.19 18.26 L 74.30 19.52 L 76.33 20.91 L 78.29 22.44 L 80.16 24.11 L 81.93 25.90 L 83.59 27.81 L 85.14 29.83 L 86.57 31.96 L 87.86 34.20 L 89.02 36.52 L 90.04 38.93 L 90.90 41.41 L 91.61 43.96 L 92.17 46.56 L 92.55 49.21 L 92.77 51.89 L 92.83 54.60 L 92.70 57.33 L 92.41 60.05 L 91.94 62.77 L 91.29 65.46 L 90.48 68.13 L 89.47 70.80 L 92.09 71.78 L 93.11 69.03 L 93.97 66.19 L 94.64 63.32 L 95.13 60.43 L 95.43 57.53 L 95.54 54.63 L 95.47 51.75 L 95.23 48.90 L 94.80 46.08 L 94.20 43.32 L 93.43 40.61 L 92.49 37.98 L 91.40 35.42 L 90.15 32.95 L 88.76 30.59 L 87.23 28.33 L 85.58 26.18 L 83.80 24.16 L 81.90 22.26 L 79.90 20.50 L 77.81 18.88 L 75.64 17.41 L 73.39 16.08 L 71.07 14.91 L 68.70 13.90 L 66.29 13.04 L 63.84 12.34 L 61.37 11.81 L 58.89 11.43 L 56.41 11.21 L 53.93 11.16 L 51.47 11.25 L 49.04 11.51 L 46.65 11.91 L 44.30 12.47 L 42.01 13.16 L 39.79 13.99 L 37.64 14.96 L 35.56 16.05 L 33.58 17.27 L 31.69 18.60 L 29.91 20.03 L 28.23 21.57 L 26.66 23.20 L 25.21 24.91 L 23.89 26.69 L 22.69 28.55 L 21.61 30.46 L 20.67 32.42 L 19.87 34.42 L 19.19 36.45 L 18.66 38.51 L 18.25 40.58 L 17.99 42.65 L 17.86 44.72 L 17.85 46.78 L 17.99 48.81 L 18.24 50.82 L 18.63 52.79 L 19.13 54.71 L 19.75 56.59 L 20.48 58.40 L 21.32 60.15 L 22.27 61.83 L 23.30 63.42 L 24.43 64.94 L 25.65 66.37 L 26.94 67.70 L 28.30 68.94 L 29.72 70.07 L 31.20 71.11 L 32.73 72.03 L 34.30 72.85 L 35.91 73.56 L 37.54 74.16 L 39.19 74.65 L 40.86 75.03 L 42.52 75.30 L 44.19 75.45 L 45.84 75.50 L 47.48 75.44 L 49.10 75.28 L 50.68 75.02 L 52.23 74.66 L 53.73 74.21 L 55.19 73.66 L 56.59 73.03 L 57.94 72.31 L 59.22 71.52 L 60.43 70.66 L 61.57 69.73 L 62.64 68.74 L 63.63 67.69 L 64.54 66.60 L 65.36 65.46 L 66.10 64.29 L 66.76 63.08 L 67.32 61.85 L 67.80 60.60 L 68.19 59.33 L 68.50 58.06 L 68.71 56.79 L 68.85 55.52 L 68.89 54.27 L 68.86 53.03 L 68.74 51.81 L 68.55 50.62 L 68.28 49.45 L 67.94 48.33 L 67.54 47.25 L 67.06 46.21 L 66.53 45.21 L 65.94 44.27 L 65.30 43.39 L 64.62 42.56 L 63.89 41.79 L 63.12 41.08 L 62.32 40.44 L 61.49 39.86 L 60.64 39.35 L 59.77 38.90 L 58.88 38.52 L 57.99 38.21 L 57.09 37.96 L 56.20 37.78 L 55.31 37.66 L 54.43 37.60 L 53.56 37.61 L 52.71 37.67 L 51.89 37.79 L 51.09 37.97 L 50.32 38.19 L 49.58 38.46 L 48.88 38.78 L 48.21 39.14 L 47.59 39.54 L 47.01 39.97 L 46.48 40.44 L 45.99 40.93 L 45.54 41.44 L 45.15 41.97 L 44.80 42.52 L 44.51 43.08 L 44.26 43.64 L 44.06 44.21 L 43.91 44.78 L 43.80 45.34 L 43.75 45.89 L 43.73 46.44 L 43.76 46.96 L 43.83 47.47 L 43.94 47.96 L 44.08 48.43 L 44.26 48.87 L 44.47 49.28 L 44.70 49.66 L 44.97 50.00 L 45.25 50.32 L 45.55 50.59 L 45.86 50.82 Z" fill="#ffffff" opacity="0.55"/><path d="M 51.58 46.56 L 51.91 46.43 L 52.25 46.34 L 52.61 46.27 L 52.99 46.24 L 53.38 46.24 L 53.78 46.27 L 54.19 46.34 L 54.60 46.45 L 55.02 46.60 L 55.43 46.78 L 55.85 47.00 L 56.25 47.27 L 56.65 47.57 L 57.03 47.91 L 57.39 48.29 L 57.73 48.71 L 58.05 49.16 L 58.34 49.65 L 58.60 50.18 L 58.82 50.73 L 59.01 51.31 L 59.16 51.92 L 59.27 52.56 L 59.33 53.21 L 59.35 53.88 L 59.32 54.57 L 59.24 55.27 L 59.11 55.97 L 58.92 56.68 L 58.68 57.39 L 58.38 58.09 L 58.04 58.79 L 57.63 59.47 L 57.17 60.14 L 56.66 60.78 L 56.09 61.40 L 55.47 61.99 L 54.80 62.55 L 54.09 63.07 L 53.32 63.55 L 52.51 63.98 L 51.66 64.36 L 50.78 64.69 L 49.85 64.97 L 48.90 65.18 L 47.92 65.34 L 46.91 65.43 L 45.88 65.45 L 44.84 65.40 L 43.79 65.29 L 42.74 65.10 L 41.68 64.84 L 40.63 64.50 L 39.59 64.09 L 38.56 63.61 L 37.56 63.05 L 36.58 62.42 L 35.63 61.71 L 34.71 60.94 L 33.84 60.09 L 33.01 59.18 L 32.24 58.21 L 31.52 57.17 L 30.87 56.08 L 30.28 54.93 L 29.75 53.73 L 29.31 52.48 L 28.94 51.19 L 28.65 49.87 L 28.44 48.51 L 28.33 47.13 L 28.30 45.73 L 28.36 44.31 L 28.52 42.89 L 28.77 41.46 L 29.12 40.03 L 29.56 38.62 L 30.10 37.22 L 30.73 35.85 L 31.46 34.50 L 32.29 33.19 L 33.20 31.93 L 34.21 30.71 L 35.30 29.55 L 36.47 28.45 L 37.73 27.42 L 39.06 26.47 L 40.47 25.59 L 41.94 24.80 L 43.47 24.09 L 45.06 23.48 L 46.71 22.97 L 48.39 22.56 L 50.12 22.26 L 51.88 22.07 L 53.66 21.99 L 55.46 22.02 L 57.27 22.17 L 59.08 22.44 L 60.89 22.83 L 62.68 23.33 L 64.45 23.96 L 66.19 24.70 L 67.90 25.56 L 69.56 26.54 L 71.17 27.62 L 72.72 28.82 L 74.20 30.13 L 75.61 31.54 L 76.93 33.04 L 78.17 34.64 L 79.31 36.33 L 80.35 38.11 L 81.28 39.96 L 82.09 41.88 L 82.79 43.86 L 83.37 45.90 L 83.81 47.98 L 84.13 50.11 L 84.31 52.27 L 84.35 54.45 L 84.26 56.65 L 84.02 58.85 L 83.64 61.05 L 83.12 63.23 L 82.45 65.39 L 81.65 67.52 L 80.70 69.61 L 79.61 71.65 L 78.39 73.63 L 77.04 75.54 L 75.56 77.37 L 73.95 79.12 L 72.23 80.77 L 70.39 82.32 L 68.44 83.76 L 66.39 85.09 L 64.25 86.28 L 62.02 87.35 L 59.72 88.28 L 57.35 89.07 L 54.91 89.70 L 52.42 90.19 L 49.90 90.52 L 47.34 90.69 L 44.75 90.69 L 42.16 90.53 L 39.57 90.21 L 36.99 89.72 L 34.42 89.06 L 31.89 88.24 L 29.41 87.25 L 26.97 86.10 L 24.60 84.79 L 22.30 83.32 L 20.09 81.70 L 17.97 79.94 L 15.96 78.03 L 14.06 75.99 L 12.26 73.78 L 10.09 75.56 L 11.97 77.82 L 14.00 79.99 L 16.15 82.00 L 18.41 83.87 L 20.77 85.58 L 23.22 87.13 L 25.75 88.51 L 28.34 89.72 L 30.99 90.76 L 33.69 91.62 L 36.42 92.30 L 39.17 92.81 L 41.93 93.14 L 44.69 93.30 L 47.43 93.28 L 50.15 93.08 L 52.84 92.72 L 55.48 92.19 L 58.07 91.50 L 60.59 90.65 L 63.04 89.65 L 65.41 88.50 L 67.68 87.21 L 69.85 85.79 L 71.92 84.25 L 73.86 82.59 L 75.69 80.82 L 77.39 78.94 L 78.96 76.98 L 80.39 74.94 L 81.68 72.82 L 82.82 70.65 L 83.81 68.42 L 84.66 66.14 L 85.35 63.83 L 85.90 61.50 L 86.29 59.16 L 86.53 56.81 L 86.61 54.47 L 86.55 52.15 L 86.35 49.85 L 86.00 47.58 L 85.51 45.36 L 84.88 43.19 L 84.12 41.08 L 83.24 39.04 L 82.24 37.07 L 81.12 35.19 L 79.89 33.39 L 78.56 31.69 L 77.14 30.10 L 75.63 28.60 L 74.03 27.22 L 72.37 25.95 L 70.65 24.80 L 68.87 23.77 L 67.04 22.87 L 65.17 22.09 L 63.27 21.43 L 61.35 20.91 L 59.42 20.51 L 57.48 20.24 L 55.55 20.09 L 53.63 20.07 L 51.72 20.17 L 49.85 20.39 L 48.00 20.73 L 46.20 21.18 L 44.45 21.74 L 42.75 22.40 L 41.12 23.17 L 39.55 24.03 L 38.06 24.98 L 36.64 26.02 L 35.30 27.13 L 34.05 28.32 L 32.90 29.57 L 31.83 30.88 L 30.86 32.24 L 29.99 33.65 L 29.22 35.10 L 28.56 36.58 L 27.99 38.08 L 27.53 39.60 L 27.17 41.13 L 26.92 42.66 L 26.76 44.19 L 26.71 45.72 L 26.75 47.22 L 26.89 48.70 L 27.13 50.16 L 27.45 51.58 L 27.86 52.96 L 28.36 54.29 L 28.93 55.57 L 29.58 56.80 L 30.30 57.97 L 31.08 59.08 L 31.92 60.12 L 32.82 61.09 L 33.77 61.99 L 34.76 62.81 L 35.79 63.56 L 36.86 64.23 L 37.95 64.82 L 39.06 65.33 L 40.19 65.76 L 41.33 66.11 L 42.47 66.37 L 43.62 66.56 L 44.75 66.68 L 45.88 66.71 L 46.99 66.67 L 48.07 66.56 L 49.13 66.38 L 50.17 66.13 L 51.16 65.82 L 52.12 65.45 L 53.04 65.02 L 53.91 64.54 L 54.73 64.01 L 55.50 63.43 L 56.22 62.81 L 56.88 62.16 L 57.49 61.48 L 58.03 60.77 L 58.52 60.03 L 58.95 59.28 L 59.32 58.51 L 59.63 57.74 L 59.88 56.96 L 60.07 56.18 L 60.20 55.40 L 60.28 54.64 L 60.29 53.88 L 60.26 53.14 L 60.18 52.43 L 60.04 51.73 L 59.86 51.06 L 59.64 50.42 L 59.38 49.81 L 59.08 49.24 L 58.74 48.70 L 58.38 48.21 L 57.99 47.75 L 57.57 47.34 L 57.14 46.96 L 56.68 46.64 L 56.22 46.35 L 55.75 46.11 L 55.27 45.92 L 54.80 45.77 L 54.32 45.66 L 53.85 45.59 L 53.39 45.57 L 52.95 45.59 L 52.51 45.64 L 52.10 45.73 L 51.71 45.85 L 51.36 46.00 Z" fill="#ffffff" opacity="0.55"/><circle cx="50" cy="50" r="9" fill="#000206"/><circle cx="50" cy="50" r="12" fill="none" stroke="#7fd8ec" stroke-opacity="0.35" stroke-width="1.5"/><ellipse cx="36" cy="24" rx="16" ry="6" fill="#ffffff" opacity="0.28" transform="rotate(-30 36 24)"/></svg></div>
+      <div class="dive-bubbles"></div>
+    </div>
+  </div>
+
+  <audio id="dive-sound" preload="auto" playsinline src="assets/dive_swirl.wav" hidden></audio>
+  <audio id="surface-sound" preload="auto" playsinline src="assets/surface_swirl.wav" hidden></audio>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Shark preview">
+    <button class="lb-close" type="button" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" type="button" aria-label="Previous shark">&#8249;</button>
+    <img id="lb-img" src="assets/shark_pixel_glasses.webp" alt="">
+    <button class="lb-nav lb-next" type="button" aria-label="Next shark">&#8250;</button>
+    <p class="lb-count" id="lb-count"></p>
+  </dialog>
+
+  <script>
+    (function () {
+      var cast = document.getElementById('cast');
+      var sharks = [];
+      Array.prototype.forEach.call(cast.querySelectorAll('.tile'), function (b, i) {
+        var img = b.querySelector('img');
+        sharks.push([img.getAttribute('src'), img.getAttribute('alt')]);
+        b.addEventListener('click', function () { openLb(i); });
+      });
+
+      var lb = document.getElementById('lightbox');
+      var lbImg = document.getElementById('lb-img');
+      var lbCount = document.getElementById('lb-count');
+      var current = 0;
+      var sheetMode = false;
+
+      function show(i) {
+        sheetMode = false;
+        lb.classList.remove('sheet-view');
+        current = (i + sharks.length) % sharks.length;
+        lbImg.src = sharks[current][0];
+        lbImg.alt = sharks[current][1];
+        lbCount.textContent = (current + 1) + ' / ' + sharks.length;
+        lb.querySelector('.lb-prev').hidden = false;
+        lb.querySelector('.lb-next').hidden = false;
+      }
+      function openLb(i) {
+        show(i);
+        if (typeof lb.showModal === 'function') lb.showModal();
+        else lb.setAttribute('open', '');
+      }
+      function openSheet() {
+        sheetMode = true;
+        lb.classList.add('sheet-view');
+        lbImg.src = document.querySelector('#sheet-open img').src;
+        lbImg.alt = 'Preview grid of 16 hand-drawn Sneaky Sharks';
+        lbCount.textContent = 'Collection preview';
+        lb.querySelector('.lb-prev').hidden = true;
+        lb.querySelector('.lb-next').hidden = true;
+        if (typeof lb.showModal === 'function') lb.showModal();
+        else lb.setAttribute('open', '');
+      }
+      function closeLb() {
+        if (typeof lb.close === 'function') lb.close();
+        else lb.removeAttribute('open');
+      }
+      document.getElementById('sheet-open').addEventListener('click', openSheet);
+      lb.querySelector('.lb-close').addEventListener('click', closeLb);
+      lb.querySelector('.lb-prev').addEventListener('click', function () { if (!sheetMode) show(current - 1); });
+      lb.querySelector('.lb-next').addEventListener('click', function () { if (!sheetMode) show(current + 1); });
+      lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', function (e) {
+        if (!lb.open || sheetMode) return;
+        if (e.key === 'ArrowLeft') show(current - 1);
+        if (e.key === 'ArrowRight') show(current + 1);
+      });
+
+
+      // Whirlpool dive
+      var whirl = document.getElementById('whirl');
+      var dive = document.getElementById('dive');
+      var uwCast = document.getElementById('uw-cast');
+      var surfaceBtn = document.getElementById('surface');
+      var diving = false;
+      var leaving = false;
+      var enterTimer = null;
+      var leaveTimer = null;
+      var diveScene = document.getElementById('dive-scene');
+      var whirlWrap = document.querySelector('.whirl-wrap');
+      var fallbackToggle = document.getElementById('dive-fallback');
+      var diveSound = document.getElementById('dive-sound');
+      var surfaceSound = document.getElementById('surface-sound');
+      var audioContext = null;
+      var fallbackSource = null;
+      var soundToken = 0;
+      var failedSound = null;
+
+      function reducedMotion() {
+        return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+      }
+      function focusControl(el) {
+        try { el.focus({ preventScroll: true }); }
+        catch (e) { try { el.focus(); } catch (err) {} }
+      }
+
+      function synthesizeSound(name) {
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          if (!audioContext) audioContext = new AC();
+          if (audioContext.state !== 'running') {
+            var resumed = audioContext.resume();
+            if (resumed && resumed.catch) resumed.catch(function () {});
+          }
+          if (fallbackSource) {
+            try { fallbackSource.stop(); } catch (e) {}
+            fallbackSource = null;
+          }
+          var duration = name === 'dive' ? 1.9 : 1.05;
+          var length = Math.floor(audioContext.sampleRate * duration);
+          var buffer = audioContext.createBuffer(1, length, audioContext.sampleRate);
+          var data = buffer.getChannelData(0);
+          var smooth = 0;
+          for (var i = 0; i < length; i++) {
+            var x = i / length;
+            smooth = .88 * smooth + .12 * (Math.random() * 2 - 1);
+            var fade = Math.min(1, x / .14) * Math.min(1, (1 - x) / .32);
+            data[i] = Math.tanh(smooth * 3) * .12 * fade * (.75 + .25 * Math.sin(x * Math.PI * 8));
+          }
+          var source = audioContext.createBufferSource();
+          source.buffer = buffer;
+          source.connect(audioContext.destination);
+          fallbackSource = source;
+          source.start();
+        } catch (e) {}
+      }
+
+      function playSound(name) {
+        var token = ++soundToken;
+        failedSound = null;
+        try {
+          [diveSound, surfaceSound].forEach(function (a) {
+            if (a) {
+              try { a.pause(); } catch (e) {}
+            }
+          });
+          if (fallbackSource) {
+            try { fallbackSource.stop(); } catch (e) {}
+            fallbackSource = null;
+          }
+          var a = name === 'dive' ? diveSound : surfaceSound;
+          if (!a) { synthesizeSound(name); return; }
+          try { a.currentTime = 0; } catch (e) {}
+          a.muted = false;
+          a.volume = 1;
+          var result = a.play();
+          if (result && typeof result.catch === 'function') {
+            result.catch(function (err) {
+              if (token !== soundToken) return;
+              if (err && err.name === 'AbortError') return;
+              if (err && err.name === 'NotAllowedError') {
+                failedSound = name;
+                return;
+              }
+              synthesizeSound(name);
+            });
+          }
+        } catch (e) {
+          if (token === soundToken) synthesizeSound(name);
+        }
+      }
+
+      function retrySound() {
+        if (failedSound) {
+          var name = failedSound;
+          failedSound = null;
+          playSound(name);
+        }
+      }
+
+      uwCast.innerHTML = '';
+      sharks.forEach(function (s, i) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'uw-shark';
+        b.style.setProperty('--i', Math.min(i, 11));
+        b.style.setProperty('--d', (i % 4) * -1.3 + 's');
+        b.setAttribute('aria-label', 'Enlarge: ' + s[1]);
+        var img = document.createElement('img');
+        img.src = s[0];
+        img.alt = s[1];
+        img.decoding = 'async';
+        b.appendChild(img);
+        b.addEventListener('click', function () { openLb(i); });
+        uwCast.appendChild(b);
+      });
+
+      function diveIn() {
+        if (diving) return;
+        diving = true;
+        leaving = false;
+        clearTimeout(enterTimer);
+        clearTimeout(leaveTimer);
+        var r = whirl.getBoundingClientRect();
+        dive.style.setProperty('--wx', (r.left + r.width / 2) + 'px');
+        dive.style.setProperty('--wy', (r.top + r.height / 2) + 'px');
+        dive.hidden = false;
+        dive.setAttribute('aria-hidden', 'false');
+        document.documentElement.classList.add('diving');
+        diveScene.scrollTop = 0;
+        dive.classList.remove('leaving', 'arrived');
+        dive.classList.add('entering');
+        var reduce = reducedMotion();
+        var t = reduce ? 350 : 2100;
+        playSound('dive');
+        enterTimer = setTimeout(function () {
+          if (!diving || leaving) return;
+          dive.classList.remove('entering');
+          dive.classList.add('arrived');
+          focusControl(surfaceBtn);
+        }, t);
+      }
+
+      function surface() {
+        if (!diving || leaving) return;
+        leaving = true;
+        clearTimeout(enterTimer);
+        if (lb.open) closeLb();
+        dive.classList.remove('entering', 'arrived');
+        dive.classList.add('leaving');
+        var t = reducedMotion() ? 300 : 1300;
+        playSound('surface');
+        leaveTimer = setTimeout(function () {
+          dive.classList.remove('leaving');
+          dive.hidden = true;
+          dive.setAttribute('aria-hidden', 'true');
+          document.documentElement.classList.remove('diving');
+          diving = false;
+          leaving = false;
+          focusControl(whirl);
+        }, t);
+      }
+
+      // Pointer and touch release are user gestures, so audio can start here.
+      // The trailing click is suppressed to keep one tap from opening a shark.
+      var suppressClickUntil = 0;
+      function now() { return new Date().getTime(); }
+      function clearSuppression() { suppressClickUntil = 0; }
+
+      window.addEventListener('pointerdown', clearSuppression, true);
+      window.addEventListener('keydown', clearSuppression, true);
+      if (!window.PointerEvent) window.addEventListener('touchstart', clearSuppression, { capture: true, passive: true });
+
+      document.addEventListener('click', function (e) {
+        if (!suppressClickUntil) return;
+        if (now() > suppressClickUntil) {
+          clearSuppression();
+          return;
+        }
+        // Keyboard and assistive activation can produce a click with detail 0.
+        if (e.detail === 0) return;
+        clearSuppression();
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        retrySound();
+      }, true);
+
+      function bindRelease(root, action) {
+        var pointer = null;
+        var touch = null;
+        var touchHandled = false;
+
+        function moved(start, x, y) {
+          var dx = x - start.x, dy = y - start.y;
+          return Math.sqrt(dx * dx + dy * dy) > 18;
+        }
+        function activate() {
+          suppressClickUntil = now() + 800;
+          action();
+        }
+
+        root.addEventListener('pointerdown', function (e) {
+          if (e.isPrimary === false) {
+            if (pointer) pointer.cancelled = true;
+            return;
+          }
+          if (e.pointerType === 'mouse' && e.button !== 0) {
+            pointer = null;
+            return;
+          }
+          pointer = { id: e.pointerId, x: e.clientX, y: e.clientY, cancelled: false, type: e.pointerType };
+          touchHandled = false;
+        });
+        root.addEventListener('pointermove', function (e) {
+          if (pointer && pointer.id === e.pointerId && moved(pointer, e.clientX, e.clientY)) pointer.cancelled = true;
+        });
+        root.addEventListener('pointerup', function (e) {
+          if (!pointer || pointer.id !== e.pointerId) return;
+          var p = pointer;
+          pointer = null;
+          if (p.cancelled || moved(p, e.clientX, e.clientY)) {
+            suppressClickUntil = now() + 800;
+            touchHandled = true;
+            return;
+          }
+          touchHandled = p.type === 'touch';
+          activate();
+        });
+        root.addEventListener('pointercancel', function () {
+          pointer = null;
+          touch = null;
+          touchHandled = true;
+        });
+        window.addEventListener('pointerup', function (e) {
+          if (pointer && pointer.id === e.pointerId && !root.contains(e.target)) pointer = null;
+        });
+
+        root.addEventListener('touchstart', function (e) {
+          if (e.touches.length !== 1) {
+            touch = null;
+            if (pointer) pointer.cancelled = true;
+            return;
+          }
+          var t = e.changedTouches[0];
+          touch = { id: t.identifier, x: t.clientX, y: t.clientY, cancelled: false };
+          touchHandled = false;
+        }, { passive: true });
+        root.addEventListener('touchmove', function (e) {
+          if (!touch) return;
+          var t = e.changedTouches[0];
+          if (moved(touch, t.clientX, t.clientY)) touch.cancelled = true;
+        }, { passive: true });
+        root.addEventListener('touchcancel', function () {
+          touch = null;
+          pointer = null;
+        }, { passive: true });
+        root.addEventListener('touchend', function (e) {
+          var current = touch;
+          touch = null;
+          if (touchHandled) {
+            if (e.cancelable) e.preventDefault();
+            retrySound();
+            return;
+          }
+          if (!current || current.cancelled) {
+            if (current && current.cancelled) suppressClickUntil = now() + 800;
+            return;
+          }
+          var t = e.changedTouches[0];
+          if (moved(current, t.clientX, t.clientY)) {
+            suppressClickUntil = now() + 800;
+            return;
+          }
+          if (e.cancelable) e.preventDefault();
+          activate();
+        }, { passive: false });
+      }
+
+      bindRelease(whirlWrap, diveIn);
+      bindRelease(surfaceBtn, surface);
+      whirl.addEventListener('click', diveIn);
+      whirlWrap.addEventListener('click', function (e) {
+        if (!whirl.contains(e.target)) {
+          e.preventDefault();
+          diveIn();
+        }
+      });
+      surfaceBtn.addEventListener('click', surface);
+      var fallbackBack = document.querySelector('.fallback-back');
+      if (fallbackBack) fallbackBack.addEventListener('click', function (e) {
+        e.preventDefault();
+        surface();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && diving && !lb.open) surface();
+        if (diving && e.key === 'Tab' && !lb.open) {
+          var controls = Array.prototype.slice.call(dive.querySelectorAll('button')).filter(function (b) {
+            return !b.disabled && b.getClientRects().length > 0;
+          });
+          if (!controls.length) return;
+          var first = controls[0], last = controls[controls.length - 1];
+          if (e.shiftKey && (document.activeElement === first || !dive.contains(document.activeElement))) {
+            e.preventDefault(); focusControl(last);
+          } else if (!e.shiftKey && (document.activeElement === last || !dive.contains(document.activeElement))) {
+            e.preventDefault(); focusControl(first);
+          }
+        }
+      });
+
+      if (fallbackToggle) {
+        fallbackToggle.checked = false;
+        fallbackToggle.disabled = true;
+      }
+      document.documentElement.classList.add('whirl-ready');
+
+      document.querySelectorAll('.nav-links a').forEach(function (a) {
+        a.addEventListener('click', function () { document.getElementById('nav-toggle').checked = false; });
+      });
+    })();
+  </script>
+</body>
+</html>
